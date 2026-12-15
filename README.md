@@ -40,4 +40,4 @@ relatorio-comercial/
 
 ## ✍️ Autoria
 
-- Projeto de autoria própria, desenvolvido por **Ellen Freitas**, da modelagem da base à construção do painel.
+- Projeto desenvolvido por Ellen Freitas, desde a modelagem dos dados até a construção do dashboard.
