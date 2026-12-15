@@ -38,6 +38,6 @@ relatorio-comercial/
 
 </p>
 
-## ✍️ Autoria
+## ✍🏽 Autoria
 
 - Projeto desenvolvido por Ellen Freitas, desde a modelagem dos dados até a construção do dashboard.
