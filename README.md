@@ -8,7 +8,7 @@ Dashboard desenvolvido em Power BI para acompanhar o desempenho comercial de uma
 * **Ticket médio e vendas:** valor médio por venda e quantidade de vendas por mês
 * **Status da venda:** distribuição entre vendas concluídas (88%), canceladas (9%) e reembolsadas (4%)
 * **Filtro de período:** seleção de um ou mais períodos para análise
-* **Alternância de métrica:** botões para alternar entre Faturamento e Receita
+* **Alternância de métrica:** botões para alternar entre faturamento e receita
 
 ## ⚙️ Ferramentas
 
