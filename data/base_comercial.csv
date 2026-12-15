@@ -1,0 +1,726 @@
+﻿Canal_Venda;Categoria;Curso;Ano;Trimestre;Mês;Dia;Soma de Desconto_Pct;Estado;Forma_Pagamento;ID_Cliente;ID_Venda;Soma de Qtd_Parcelas;Status_Venda;Soma de Valor_Bruto;Soma de Valor_Liquido;Vendedor
+E-mail Marketing;Dados;Excel Avançado;2026;Qtr 3;agosto;10;2;PE;Cartão de Crédito;C0142;V00221;1;Concluída;890;712;Elaine Prado
+E-mail Marketing;Dados;Excel Avançado;2026;Qtr 3;agosto;18;0;BA;Cartão de Crédito;C0407;V00833;10;Concluída;4346;4345,75;Fábio Nery
+E-mail Marketing;Dados;Excel Avançado;2026;Qtr 3;agosto;27;0;CE;Boleto Parcelado;C0121;V00191;12;Cancelada;890;890;Heitor Campos
+E-mail Marketing;Dados;Excel Avançado;2026;Qtr 3;setembro;19;5;PR;Boleto Parcelado;C0770;V00496;3;Concluída;3083;2928,9;Carolina Reis
+E-mail Marketing;Dados;Excel Avançado;2026;Qtr 4;outubro;15;0;MG;Cartão de Crédito;C0157;V00278;1;Concluída;890;890;Diego Fontes
+E-mail Marketing;Dados;Power BI Essencial;2025;Qtr 4;outubro;29;1;PR;Cartão de Crédito;C0191;V00006;1;Concluída;1190;1071;Heitor Campos
+E-mail Marketing;Dados;Power BI Essencial;2025;Qtr 4;dezembro;10;5;SP;Boleto Parcelado;C0531;V00579;10;Concluída;1190;1130,5;Diego Fontes
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 1;março;6;2;MG;Boleto Parcelado;C0571;V00725;3;Concluída;1190;952;Diego Fontes
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 1;março;19;0;SP;Boleto Parcelado;C0466;V00724;6;Concluída;1190;1190;Elaine Prado
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 2;junho;11;15;CE;Pix;C0121;V01159;1;Concluída;1190;1011,5;Diego Fontes
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 2;junho;11;0;SP;Cartão de Crédito;C0433;V00363;1;Concluída;1190;1190;Carolina Reis
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 3;agosto;10;5;PR;Boleto Parcelado;C0529;V00840;6;Concluída;3904;3709,02;Carolina Reis
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 3;agosto;14;1;MG;Boleto Parcelado;C0150;V00192;12;Concluída;1190;1071;Elaine Prado
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 3;agosto;14;2;SP;Cartão de Crédito;C0780;V00111;10;Concluída;1190;952;Elaine Prado
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 3;setembro;19;0;SP;Cartão de Crédito;C0237;V00446;1;Concluída;1190;1190;Bruno Matos
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 4;outubro;7;0;SC;Pix;C0593;V00738;10;Concluída;4803;4803,08;Fábio Nery
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 4;outubro;16;15;SP;Cartão de Crédito;C0701;V00729;1;Concluída;1190;1011,5;Elaine Prado
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 4;outubro;18;0;BA;Pix;C0320;V00502;12;Concluída;1190;1190;Aline Torres
+E-mail Marketing;Dados;Power BI Essencial;2026;Qtr 4;outubro;25;5;RJ;Boleto Parcelado;C0333;V00908;3;Concluída;1190;1130,5;Heitor Campos
+E-mail Marketing;Dados;Python para Dados;2026;Qtr 1;janeiro;11;15;PE;Cartão de Crédito;C0388;V00387;1;Concluída;1290;1096,5;Heitor Campos
+E-mail Marketing;Dados;Python para Dados;2026;Qtr 2;maio;14;1;SC;Cartão de Crédito;C0598;V00835;6;Concluída;1290;1161;Giovana Leal
+E-mail Marketing;Dados;Python para Dados;2026;Qtr 3;agosto;31;0;MG;Boleto;C0691;V00015;1;Concluída;1290;1290;Heitor Campos
+E-mail Marketing;Dados;SQL para Análise de Dados;2025;Qtr 4;novembro;27;0;BA;Cartão de Crédito;C0507;V00541;12;Concluída;990;990;Fábio Nery
+E-mail Marketing;Dados;SQL para Análise de Dados;2025;Qtr 4;dezembro;4;5;PR;Boleto;C0369;V00524;1;Concluída;990;940,5;Diego Fontes
+E-mail Marketing;Dados;SQL para Análise de Dados;2025;Qtr 4;dezembro;21;0;RS;Boleto;C0643;V00997;3;Cancelada;3310;3310,38;Fábio Nery
+E-mail Marketing;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;24;0;CE;Boleto;C0731;V01115;2;Concluída;3063;3063,29;Fábio Nery
+E-mail Marketing;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;5;0;GO;Boleto;C0031;V00607;2;Concluída;4063;4063,11;Fábio Nery
+E-mail Marketing;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;5;1;GO;Cartão de Crédito;C0599;V00897;10;Concluída;990;891;Fábio Nery
+E-mail Marketing;Dados;SQL para Análise de Dados;2026;Qtr 3;agosto;18;5;MG;Cartão de Crédito;C0456;V00001;12;Concluída;990;940,5;Diego Fontes
+E-mail Marketing;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;6;2;RJ;Boleto;C0072;V01127;3;Concluída;990;792;Fábio Nery
+E-mail Marketing;Finanças;Finanças Pessoais;2026;Qtr 2;maio;28;15;RJ;Boleto Parcelado;C0526;V00384;6;Concluída;590;501,5;Aline Torres
+E-mail Marketing;Finanças;Finanças Pessoais;2026;Qtr 2;junho;3;5;PE;Boleto;C0523;V00450;2;Concluída;590;560,5;Fábio Nery
+E-mail Marketing;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;24;2;PE;Cartão de Crédito;C0404;V00592;10;Concluída;1475;1180;Aline Torres
+E-mail Marketing;Finanças;Finanças Pessoais;2026;Qtr 4;outubro;23;1;SP;Boleto;C0774;V00896;3;Concluída;590;531;Giovana Leal
+E-mail Marketing;Gestão;Gestão de Projetos;2025;Qtr 4;outubro;14;1;RJ;Cartão de Crédito;C0543;V00414;1;Concluída;1090;981;Aline Torres
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;17;15;BA;Pix;C0201;V00313;1;Concluída;5294;4499,53;Diego Fontes
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;25;5;RJ;Pix;C0792;V00534;1;Concluída;1090;1035,5;Fábio Nery
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 2;abril;26;0;MG;Cartão de Crédito;C0157;V00345;3;Concluída;1090;1090;Diego Fontes
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 2;abril;26;5;MG;Cartão de Crédito;C0164;V00863;1;Concluída;4143;3936,21;Giovana Leal
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 3;julho;16;5;RS;Pix;C0198;V00133;12;Concluída;1090;1035,5;Carolina Reis
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;5;15;MG;Cartão de Crédito;C0755;V00562;1;Concluída;1090;926,5;Carolina Reis
+E-mail Marketing;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;21;15;SP;Cartão de Crédito;C0452;V00577;1;Concluída;1090;926,5;Aline Torres
+E-mail Marketing;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;3;0;BA;Boleto Parcelado;C0580;V00394;3;Concluída;790;790;Fábio Nery
+E-mail Marketing;Gestão;Liderança e Equipes;2025;Qtr 4;novembro;7;0;SP;Pix;C0734;V00737;1;Concluída;2141;2140,59;Diego Fontes
+E-mail Marketing;Gestão;Liderança e Equipes;2026;Qtr 1;março;21;2;SC;Pix;C0720;V00643;12;Concluída;790;632;Bruno Matos
+E-mail Marketing;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;3;0;BA;Cartão de Crédito;C0074;V00153;10;Concluída;2777;2777,34;Elaine Prado
+E-mail Marketing;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;13;5;PR;Cartão de Crédito;C0285;V00531;12;Concluída;790;750,5;Bruno Matos
+E-mail Marketing;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;16;1;RS;Cartão de Crédito;C0638;V00475;1;Concluída;790;711;Aline Torres
+E-mail Marketing;Idiomas;Inglês para Negócios;2025;Qtr 4;novembro;14;15;SC;Cartão de Crédito;C0123;V00090;1;Concluída;1390;1181,5;Aline Torres
+E-mail Marketing;Idiomas;Inglês para Negócios;2026;Qtr 3;setembro;20;15;PR;Pix;C0070;V00505;1;Concluída;5488;4664,45;Aline Torres
+E-mail Marketing;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;23;1;SP;Cartão de Crédito;C0672;V00007;10;Concluída;1390;1251;Diego Fontes
+E-mail Marketing;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;24;5;CE;Boleto Parcelado;C0658;V01149;12;Concluída;1390;1320,5;Bruno Matos
+E-mail Marketing;Inovação;Design Thinking;2025;Qtr 4;novembro;29;15;SC;Cartão de Crédito;C0197;V00408;1;Concluída;690;586,5;Giovana Leal
+E-mail Marketing;Inovação;Design Thinking;2025;Qtr 4;dezembro;9;15;SP;Pix;C0297;V00176;1;Concluída;690;586,5;Giovana Leal
+E-mail Marketing;Inovação;Design Thinking;2025;Qtr 4;dezembro;14;2;SP;Boleto Parcelado;C0769;V00027;3;Concluída;690;552;Diego Fontes
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 1;março;5;0;MG;Cartão de Crédito;C0551;V00977;3;Concluída;690;690;Giovana Leal
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;abril;1;5;PR;Pix;C0437;V01160;10;Concluída;2534;2407,36;Bruno Matos
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;abril;15;0;GO;Cartão de Crédito;C0787;V00423;10;Concluída;690;690;Fábio Nery
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;junho;11;1;RJ;Pix;C0186;V00481;12;Concluída;690;621;Diego Fontes
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;junho;13;0;PR;Boleto;C0726;V00208;2;Concluída;2284;2283,77;Aline Torres
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;junho;20;5;SP;Cartão de Crédito;C0557;V00232;12;Concluída;690;655,5;Carolina Reis
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 2;junho;23;15;SP;Cartão de Crédito;C0097;V00830;1;Concluída;2032;1727,21;Diego Fontes
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 3;julho;25;0;SC;Pix;C0677;V00523;12;Concluída;2333;2332,61;Fábio Nery
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 3;agosto;4;0;RJ;Pix;C0089;V00401;1;Concluída;690;690;Heitor Campos
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 3;agosto;11;5;SP;Cartão de Crédito;C0553;V00329;1;Concluída;690;655,5;Fábio Nery
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 3;setembro;4;5;BA;Cartão de Crédito;C0642;V00215;1;Concluída;690;655,5;Aline Torres
+E-mail Marketing;Inovação;Design Thinking;2026;Qtr 4;outubro;30;1;PE;Pix;C0090;V00425;12;Concluída;690;621;Elaine Prado
+E-mail Marketing;Marketing;Marketing Digital;2025;Qtr 4;outubro;26;5;SP;Pix;C0266;V00965;1;Concluída;950;902,5;Bruno Matos
+E-mail Marketing;Marketing;Marketing Digital;2025;Qtr 4;dezembro;14;5;SP;Cartão de Crédito;C0294;V00220;1;Concluída;950;902,5;Diego Fontes
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;3;5;PR;Pix;C0094;V00670;1;Concluída;950;902,5;Aline Torres
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 1;março;4;2;RJ;Cartão de Crédito;C0099;V00072;1;Concluída;950;760;Diego Fontes
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 2;junho;14;0;MG;Cartão de Crédito;C0710;V00770;1;Cancelada;950;950;Bruno Matos
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 2;junho;22;5;RS;Boleto Parcelado;C0389;V01034;12;Concluída;3580;3401,3;Carolina Reis
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 2;junho;24;1;SP;Boleto Parcelado;C0405;V00294;3;Concluída;950;855;Fábio Nery
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 4;outubro;12;1;SP;Pix;C0339;V00303;1;Concluída;950;855;Aline Torres
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 4;outubro;14;0;SC;Cartão de Crédito;C0695;V00100;3;Concluída;950;950;Bruno Matos
+E-mail Marketing;Marketing;Marketing Digital;2026;Qtr 4;outubro;29;15;RJ;Boleto Parcelado;C0387;V00848;6;Concluída;950;807,5;Fábio Nery
+Indicação;Dados;Excel Avançado;2025;Qtr 4;novembro;2;0;SP;Pix;C0271;V00444;1;Concluída;890;890;Fábio Nery
+Indicação;Dados;Excel Avançado;2025;Qtr 4;novembro;13;5;SC;Pix;C0402;V00730;1;Concluída;890;845,5;Carolina Reis
+Indicação;Dados;Excel Avançado;2026;Qtr 1;janeiro;31;1;RJ;Cartão de Crédito;C0312;V00273;1;Concluída;890;801;Heitor Campos
+Indicação;Dados;Excel Avançado;2026;Qtr 1;março;17;0;MG;Pix;C0576;V00841;10;Concluída;890;890;Fábio Nery
+Indicação;Dados;Excel Avançado;2026;Qtr 2;abril;23;0;PR;Boleto;C0356;V00708;3;Concluída;890;890;Giovana Leal
+Indicação;Dados;Excel Avançado;2026;Qtr 2;maio;1;0;RS;Boleto Parcelado;C0247;V00472;10;Cancelada;3280;3280,28;Fábio Nery
+Indicação;Dados;Excel Avançado;2026;Qtr 2;maio;25;0;RJ;Pix;C0544;V00585;10;Concluída;2225;2225;Elaine Prado
+Indicação;Dados;Excel Avançado;2026;Qtr 3;agosto;6;5;SP;Boleto Parcelado;C0083;V00676;3;Concluída;890;845,5;Heitor Campos
+Indicação;Dados;Excel Avançado;2026;Qtr 3;agosto;25;15;PR;Boleto Parcelado;C0627;V00898;12;Concluída;2960;2515,87;Giovana Leal
+Indicação;Dados;Excel Avançado;2026;Qtr 3;setembro;17;0;RS;Cartão de Crédito;C0505;V00188;1;Cancelada;3651;3650,56;Fábio Nery
+Indicação;Dados;Excel Avançado;2026;Qtr 4;outubro;16;1;MG;Boleto;C0170;V00245;3;Cancelada;3337;3003,41;Fábio Nery
+Indicação;Dados;Excel Avançado;2026;Qtr 4;outubro;25;0;SP;Boleto;C0440;V00631;1;Concluída;890;890;Aline Torres
+Indicação;Dados;Excel Avançado;2026;Qtr 4;outubro;25;15;SP;Cartão de Crédito;C0128;V00185;1;Concluída;890;756,5;Aline Torres
+Indicação;Dados;Excel Avançado;2026;Qtr 4;outubro;30;0;MG;Pix;C0639;V01140;1;Concluída;2225;2225;Carolina Reis
+Indicação;Dados;Power BI Essencial;2025;Qtr 4;dezembro;12;1;SC;Cartão de Crédito;C0281;V00707;3;Reembolsada;1190;1071;Giovana Leal
+Indicação;Dados;Power BI Essencial;2026;Qtr 1;janeiro;12;5;SP;Pix;C0413;V00894;1;Concluída;1190;1130,5;Bruno Matos
+Indicação;Dados;Power BI Essencial;2026;Qtr 1;fevereiro;23;5;PR;Cartão de Crédito;C0666;V00942;1;Concluída;4878;4633,87;Diego Fontes
+Indicação;Dados;Power BI Essencial;2026;Qtr 1;março;9;1;PR;Boleto Parcelado;C0118;V00666;3;Concluída;1190;1071;Fábio Nery
+Indicação;Dados;Power BI Essencial;2026;Qtr 1;março;31;5;MG;Cartão de Crédito;C0398;V00855;1;Concluída;1190;1130,5;Fábio Nery
+Indicação;Dados;Power BI Essencial;2026;Qtr 3;julho;20;2;CE;Cartão de Crédito;C0262;V00479;1;Concluída;1190;952;Heitor Campos
+Indicação;Dados;Power BI Essencial;2026;Qtr 3;agosto;2;5;PE;Cartão de Crédito;C0781;V01083;6;Concluída;3793;3603,16;Aline Torres
+Indicação;Dados;Power BI Essencial;2026;Qtr 3;agosto;13;2;MG;Cartão de Crédito;C0615;V00903;1;Concluída;1190;952;Diego Fontes
+Indicação;Dados;Power BI Essencial;2026;Qtr 3;setembro;4;0;MG;Cartão de Crédito;C0745;V00412;1;Concluída;1190;1190;Fábio Nery
+Indicação;Dados;Power BI Essencial;2026;Qtr 3;setembro;26;0;CE;Boleto Parcelado;C0185;V00722;3;Concluída;4245;4245,17;Giovana Leal
+Indicação;Dados;Power BI Essencial;2026;Qtr 4;outubro;7;0;SP;Boleto;C0484;V00610;3;Concluída;1190;1190;Aline Torres
+Indicação;Dados;Power BI Essencial;2026;Qtr 4;outubro;10;0;MG;Pix;C0111;V00661;1;Concluída;1190;1190;Bruno Matos
+Indicação;Dados;Power BI Essencial;2026;Qtr 4;outubro;17;15;SP;Pix;C0067;V00723;1;Concluída;3162;2687,94;Giovana Leal
+Indicação;Dados;Power BI Essencial;2026;Qtr 4;outubro;19;0;SP;Cartão de Crédito;C0566;V00121;1;Concluída;4481;4480,5;Fábio Nery
+Indicação;Dados;Python para Dados;2026;Qtr 1;janeiro;4;1;PR;Boleto;C0754;V00035;1;Concluída;1290;1161;Heitor Campos
+Indicação;Dados;Python para Dados;2026;Qtr 1;março;29;2;MG;Boleto Parcelado;C0306;V00236;12;Reembolsada;1290;1032;Giovana Leal
+Indicação;Dados;Python para Dados;2026;Qtr 2;maio;15;5;SP;Boleto;C0768;V00484;2;Concluída;1290;1225,5;Carolina Reis
+Indicação;Dados;Python para Dados;2026;Qtr 2;junho;3;5;MG;Boleto Parcelado;C0341;V01066;3;Concluída;5780;5490,68;Giovana Leal
+Indicação;Dados;Python para Dados;2026;Qtr 2;junho;29;0;MG;Cartão de Crédito;C0655;V00461;3;Concluída;1290;1290;Fábio Nery
+Indicação;Dados;Python para Dados;2026;Qtr 3;julho;18;1;RJ;Boleto Parcelado;C0464;V00925;12;Cancelada;1290;1161;Bruno Matos
+Indicação;Dados;Python para Dados;2026;Qtr 3;julho;19;1;SP;Cartão de Crédito;C0294;V00083;3;Concluída;1290;1161;Diego Fontes
+Indicação;Dados;Python para Dados;2026;Qtr 3;julho;23;0;SP;Cartão de Crédito;C0328;V00921;1;Reembolsada;1290;1290;Giovana Leal
+Indicação;Dados;Python para Dados;2026;Qtr 3;agosto;14;5;SP;Cartão de Crédito;C0531;V00378;12;Concluída;1290;1225,5;Elaine Prado
+Indicação;Dados;Python para Dados;2026;Qtr 3;setembro;14;5;PE;Cartão de Crédito;C0062;V00116;3;Cancelada;4386;4166,28;Elaine Prado
+Indicação;Dados;Python para Dados;2026;Qtr 4;outubro;16;15;RJ;Cartão de Crédito;C0692;V01013;12;Concluída;4570;3884,29;Fábio Nery
+Indicação;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;26;0;RJ;Cartão de Crédito;C0689;V00255;1;Reembolsada;3067;3066,96;Diego Fontes
+Indicação;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;10;0;PR;Cartão de Crédito;C0191;V00123;1;Concluída;990;990;Elaine Prado
+Indicação;Dados;SQL para Análise de Dados;2026;Qtr 3;agosto;28;0;MG;Pix;C0494;V00905;1;Concluída;990;990;Carolina Reis
+Indicação;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;4;0;SP;Boleto Parcelado;C0597;V00983;6;Concluída;990;990;Fábio Nery
+Indicação;Finanças;Finanças Pessoais;2025;Qtr 4;novembro;27;15;PR;Cartão de Crédito;C0554;V00548;10;Concluída;590;501,5;Aline Torres
+Indicação;Finanças;Finanças Pessoais;2025;Qtr 4;dezembro;26;1;SP;Boleto Parcelado;C0045;V00806;12;Concluída;1903;1712,75;Aline Torres
+Indicação;Finanças;Finanças Pessoais;2026;Qtr 1;fevereiro;25;15;RS;Cartão de Crédito;C0012;V00049;1;Concluída;590;501,5;Bruno Matos
+Indicação;Finanças;Finanças Pessoais;2026;Qtr 2;junho;7;0;MG;Cartão de Crédito;C0571;V00775;1;Cancelada;590;590;Elaine Prado
+Indicação;Finanças;Finanças Pessoais;2026;Qtr 3;julho;9;0;SP;Pix;C0597;V00688;1;Concluída;590;590;Elaine Prado
+Indicação;Finanças;Finanças Pessoais;2026;Qtr 3;julho;12;2;RJ;Cartão de Crédito;C0772;V00047;12;Concluída;2014;1611,09;Elaine Prado
+Indicação;Gestão;Gestão de Projetos;2025;Qtr 4;outubro;28;0;MG;Cartão de Crédito;C0559;V01042;1;Concluída;1090;1090;Bruno Matos
+Indicação;Gestão;Gestão de Projetos;2025;Qtr 4;dezembro;14;0;SP;Pix;C0420;V00593;6;Concluída;3420;3420,29;Carolina Reis
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 2;abril;13;0;MG;Boleto;C0571;V00318;1;Concluída;1090;1090;Carolina Reis
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 2;maio;13;2;RJ;Boleto;C0080;V00982;1;Concluída;1090;872;Giovana Leal
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 2;maio;20;2;SC;Boleto Parcelado;C0616;V01047;10;Concluída;1090;872;Giovana Leal
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 2;junho;18;1;RS;Cartão de Crédito;C0319;V00646;6;Concluída;1090;981;Aline Torres
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 2;junho;25;5;GO;Pix;C0144;V00540;12;Concluída;1090;1035,5;Fábio Nery
+Indicação;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;4;0;SC;Cartão de Crédito;C0541;V00792;1;Concluída;1090;1090;Carolina Reis
+Indicação;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;17;0;MG;Boleto;C0559;V00972;2;Concluída;790;790;Aline Torres
+Indicação;Gestão;Liderança e Equipes;2025;Qtr 4;novembro;4;1;MG;Pix;C0323;V00911;10;Concluída;790;711;Aline Torres
+Indicação;Gestão;Liderança e Equipes;2025;Qtr 4;novembro;15;15;BA;Pix;C0132;V01012;1;Cancelada;790;671,5;Giovana Leal
+Indicação;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;16;15;SP;Boleto;C0217;V01016;2;Cancelada;3874;3293,01;Diego Fontes
+Indicação;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;26;0;PR;Pix;C0113;V00645;1;Concluída;790;790;Heitor Campos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 1;fevereiro;6;15;SP;Cartão de Crédito;C0382;V01136;1;Concluída;790;671,5;Heitor Campos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 2;abril;5;1;SP;Boleto Parcelado;C0744;V00626;3;Concluída;790;711;Fábio Nery
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 2;maio;9;5;RJ;Cartão de Crédito;C0510;V00244;10;Concluída;790;750,5;Fábio Nery
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 2;junho;13;15;RJ;Boleto;C0495;V00986;2;Concluída;790;671,5;Bruno Matos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 3;julho;8;0;MG;Cartão de Crédito;C0659;V00975;10;Cancelada;790;790;Heitor Campos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 3;julho;16;2;PR;Cartão de Crédito;C0070;V00869;6;Concluída;2640;2111,63;Bruno Matos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;8;5;SP;Cartão de Crédito;C0530;V00454;1;Concluída;3366;3197,67;Bruno Matos
+Indicação;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;13;0;CE;Pix;C0223;V01146;12;Concluída;790;790;Diego Fontes
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 1;fevereiro;11;5;RJ;Boleto;C0322;V01027;2;Concluída;1390;1320,5;Fábio Nery
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 1;março;19;15;BA;Boleto;C0434;V00732;2;Concluída;1390;1181,5;Heitor Campos
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 1;março;24;0;RJ;Cartão de Crédito;C0173;V00013;3;Concluída;6555;6554,74;Elaine Prado
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;7;1;SP;Pix;C0350;V00582;1;Concluída;1390;1251;Carolina Reis
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;17;0;GO;Cartão de Crédito;C0656;V00226;1;Concluída;6784;6783,95;Giovana Leal
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;5;0;RS;Boleto;C0187;V00486;3;Concluída;4623;4622,61;Heitor Campos
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;9;15;PE;Cartão de Crédito;C0062;V00460;1;Concluída;4898;4163,69;Elaine Prado
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;10;15;SP;Boleto;C0182;V00669;1;Concluída;1390;1181,5;Elaine Prado
+Indicação;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;28;5;PE;Pix;C0492;V00257;6;Concluída;1390;1320,5;Heitor Campos
+Indicação;Inovação;Design Thinking;2025;Qtr 4;novembro;7;5;PR;Cartão de Crédito;C0041;V00219;6;Concluída;690;655,5;Giovana Leal
+Indicação;Inovação;Design Thinking;2025;Qtr 4;novembro;19;0;PE;Boleto Parcelado;C0607;V00650;6;Concluída;690;690;Giovana Leal
+Indicação;Inovação;Design Thinking;2025;Qtr 4;dezembro;8;5;RJ;Boleto;C0336;V01073;1;Concluída;3450;3277,5;Elaine Prado
+Indicação;Inovação;Design Thinking;2025;Qtr 4;dezembro;23;5;BA;Boleto Parcelado;C0251;V00648;12;Concluída;690;655,5;Diego Fontes
+Indicação;Inovação;Design Thinking;2026;Qtr 1;março;17;0;SP;Pix;C0582;V00055;1;Concluída;2989;2988,78;Giovana Leal
+Indicação;Inovação;Design Thinking;2026;Qtr 1;março;24;15;MG;Boleto Parcelado;C0403;V00766;6;Concluída;2388;2029,75;Diego Fontes
+Indicação;Inovação;Design Thinking;2026;Qtr 2;abril;17;5;SP;Cartão de Crédito;C0032;V00765;1;Concluída;690;655,5;Fábio Nery
+Indicação;Inovação;Design Thinking;2026;Qtr 2;abril;23;15;PR;Pix;C0068;V00187;6;Concluída;690;586,5;Fábio Nery
+Indicação;Inovação;Design Thinking;2026;Qtr 2;abril;29;1;SP;Cartão de Crédito;C0722;V00596;3;Concluída;690;621;Fábio Nery
+Indicação;Inovação;Design Thinking;2026;Qtr 2;junho;26;5;MG;Cartão de Crédito;C0691;V01137;1;Cancelada;2125;2018,75;Diego Fontes
+Indicação;Inovação;Design Thinking;2026;Qtr 3;agosto;22;1;SC;Boleto;C0527;V00468;1;Concluída;690;621;Bruno Matos
+Indicação;Inovação;Design Thinking;2026;Qtr 4;outubro;2;5;BA;Cartão de Crédito;C0668;V00284;3;Concluída;1725;1638,75;Aline Torres
+Indicação;Marketing;Marketing Digital;2025;Qtr 4;outubro;26;5;SP;Pix;C0650;V00747;1;Concluída;3772;3583,21;Diego Fontes
+Indicação;Marketing;Marketing Digital;2026;Qtr 1;março;23;1;RJ;Cartão de Crédito;C0360;V00447;10;Concluída;950;855;Bruno Matos
+Indicação;Marketing;Marketing Digital;2026;Qtr 2;abril;13;0;RS;Boleto;C0436;V00076;1;Concluída;950;950;Diego Fontes
+Indicação;Marketing;Marketing Digital;2026;Qtr 2;abril;14;2;BA;Boleto;C0764;V01155;3;Concluída;950;760;Elaine Prado
+Indicação;Marketing;Marketing Digital;2026;Qtr 2;maio;7;1;RJ;Boleto;C0591;V00636;1;Concluída;2414;2172,32;Aline Torres
+Indicação;Marketing;Marketing Digital;2026;Qtr 2;junho;6;5;CE;Boleto Parcelado;C0678;V00297;6;Concluída;950;902,5;Aline Torres
+Indicação;Marketing;Marketing Digital;2026;Qtr 3;julho;13;1;BA;Cartão de Crédito;C0152;V00045;1;Concluída;950;855;Bruno Matos
+Indicação;Marketing;Marketing Digital;2026;Qtr 3;julho;19;5;GO;Boleto;C0547;V00808;2;Concluída;950;902,5;Aline Torres
+Indicação;Marketing;Marketing Digital;2026;Qtr 3;agosto;6;0;RS;Cartão de Crédito;C0478;V00525;1;Concluída;950;950;Carolina Reis
+Parceiros;Dados;Excel Avançado;2026;Qtr 1;janeiro;11;0;BA;Pix;C0158;V00106;12;Concluída;890;890;Elaine Prado
+Parceiros;Dados;Excel Avançado;2026;Qtr 3;agosto;10;5;RJ;Boleto Parcelado;C0259;V00565;3;Concluída;890;845,5;Heitor Campos
+Parceiros;Dados;Excel Avançado;2026;Qtr 4;outubro;1;5;SP;Boleto;C0633;V00519;2;Concluída;3890;3695,7;Giovana Leal
+Parceiros;Dados;Power BI Essencial;2026;Qtr 1;janeiro;15;5;BA;Cartão de Crédito;C0261;V00328;1;Cancelada;1190;1130,5;Carolina Reis
+Parceiros;Dados;Power BI Essencial;2026;Qtr 3;julho;2;0;RJ;Cartão de Crédito;C0264;V00448;1;Concluída;3281;3280,95;Carolina Reis
+Parceiros;Dados;Power BI Essencial;2026;Qtr 3;setembro;19;1;RJ;Pix;C0064;V00426;1;Concluída;5133;4620,13;Carolina Reis
+Parceiros;Dados;Python para Dados;2025;Qtr 4;dezembro;1;1;RJ;Boleto;C0789;V00458;2;Concluída;1290;1161;Elaine Prado
+Parceiros;Dados;Python para Dados;2025;Qtr 4;dezembro;11;5;BA;Cartão de Crédito;C0740;V00980;1;Concluída;6450;6127,5;Carolina Reis
+Parceiros;Dados;Python para Dados;2025;Qtr 4;dezembro;17;15;BA;Boleto;C0100;V00134;1;Concluída;5553;4719,73;Elaine Prado
+Parceiros;Dados;Python para Dados;2025;Qtr 4;dezembro;25;5;PR;Boleto Parcelado;C0474;V00315;6;Concluída;5730;5443,84;Carolina Reis
+Parceiros;Dados;Python para Dados;2026;Qtr 1;fevereiro;14;5;MG;Pix;C0708;V00695;1;Concluída;1290;1225,5;Giovana Leal
+Parceiros;Dados;Python para Dados;2026;Qtr 1;fevereiro;18;1;RS;Cartão de Crédito;C0415;V01148;6;Cancelada;1290;1161;Fábio Nery
+Parceiros;Dados;Python para Dados;2026;Qtr 1;março;25;1;MG;Cartão de Crédito;C0131;V00359;6;Concluída;1290;1161;Aline Torres
+Parceiros;Dados;Python para Dados;2026;Qtr 2;maio;9;15;RJ;Pix;C0387;V01101;1;Concluída;1290;1096,5;Heitor Campos
+Parceiros;Dados;Python para Dados;2026;Qtr 3;julho;3;0;SP;Pix;C0194;V00122;1;Cancelada;4980;4979,57;Aline Torres
+Parceiros;Dados;Python para Dados;2026;Qtr 3;agosto;20;5;MG;Boleto;C0682;V00093;3;Concluída;1290;1225,5;Diego Fontes
+Parceiros;Dados;Python para Dados;2026;Qtr 3;setembro;2;0;MG;Boleto Parcelado;C0136;V00890;3;Concluída;1290;1290;Carolina Reis
+Parceiros;Dados;Python para Dados;2026;Qtr 3;setembro;15;1;RJ;Boleto;C0077;V01143;1;Concluída;1290;1161;Aline Torres
+Parceiros;Dados;Python para Dados;2026;Qtr 4;outubro;15;15;MG;Boleto Parcelado;C0145;V00750;6;Concluída;4069;3458,54;Bruno Matos
+Parceiros;Dados;SQL para Análise de Dados;2025;Qtr 4;novembro;27;1;SP;Cartão de Crédito;C0582;V00780;12;Concluída;990;891;Giovana Leal
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 1;fevereiro;23;5;RJ;Boleto Parcelado;C0347;V00437;6;Concluída;990;940,5;Diego Fontes
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 1;março;13;5;SP;Cartão de Crédito;C0534;V00970;1;Concluída;990;940,5;Elaine Prado
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;11;1;PR;Boleto;C0028;V00377;3;Concluída;2475;2227,5;Elaine Prado
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;6;1;SC;Boleto;C0270;V00131;3;Concluída;990;891;Elaine Prado
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;20;0;PR;Cartão de Crédito;C0663;V00909;1;Concluída;990;990;Elaine Prado
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;11;5;BA;Cartão de Crédito;C0165;V00399;1;Concluída;990;940,5;Fábio Nery
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;26;0;PR;Boleto;C0630;V00508;2;Cancelada;990;990;Aline Torres
+Parceiros;Dados;SQL para Análise de Dados;2026;Qtr 4;outubro;31;0;SP;Cartão de Crédito;C0744;V00427;1;Concluída;990;990;Heitor Campos
+Parceiros;Finanças;Finanças Pessoais;2025;Qtr 4;outubro;30;0;PR;Boleto Parcelado;C0423;V00171;6;Concluída;1743;1743,14;Giovana Leal
+Parceiros;Finanças;Finanças Pessoais;2025;Qtr 4;novembro;22;2;BA;Boleto;C0660;V00716;3;Concluída;590;472;Bruno Matos
+Parceiros;Finanças;Finanças Pessoais;2025;Qtr 4;dezembro;6;0;RJ;Boleto Parcelado;C0637;V00653;10;Reembolsada;590;590;Fábio Nery
+Parceiros;Finanças;Finanças Pessoais;2026;Qtr 1;janeiro;19;0;BA;Boleto Parcelado;C0100;V00966;6;Concluída;590;590;Diego Fontes
+Parceiros;Finanças;Finanças Pessoais;2026;Qtr 2;maio;8;5;MG;Boleto;C0362;V00511;3;Concluída;590;560,5;Giovana Leal
+Parceiros;Finanças;Finanças Pessoais;2026;Qtr 2;junho;8;5;SP;Pix;C0073;V01081;6;Concluída;2049;1946,89;Diego Fontes
+Parceiros;Finanças;Finanças Pessoais;2026;Qtr 3;agosto;30;0;SP;Pix;C0203;V00295;10;Concluída;590;590;Carolina Reis
+Parceiros;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;1;0;MG;Pix;C0657;V00715;1;Concluída;590;590;Heitor Campos
+Parceiros;Gestão;Gestão de Projetos;2025;Qtr 4;novembro;30;1;GO;Boleto Parcelado;C0690;V00854;6;Concluída;1090;981;Diego Fontes
+Parceiros;Gestão;Gestão de Projetos;2025;Qtr 4;dezembro;29;5;BA;Boleto Parcelado;C0507;V00039;3;Concluída;1090;1035,5;Elaine Prado
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 1;fevereiro;20;5;MG;Cartão de Crédito;C0673;V00499;1;Cancelada;1090;1035,5;Aline Torres
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 1;março;2;2;SP;Boleto;C0531;V00415;2;Concluída;1090;872;Diego Fontes
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 2;maio;13;15;PR;Pix;C0361;V00821;1;Concluída;1090;926,5;Giovana Leal
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 2;maio;28;1;MG;Cartão de Crédito;C0098;V01129;1;Concluída;1090;981;Elaine Prado
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 2;junho;16;1;GO;Pix;C0051;V00634;1;Concluída;1090;981;Heitor Campos
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 2;junho;26;5;RJ;Pix;C0221;V00270;1;Concluída;1090;1035,5;Bruno Matos
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;26;0;SP;Pix;C0490;V00782;1;Concluída;1090;1090;Carolina Reis
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;27;1;PE;Boleto;C0523;V00310;2;Concluída;2725;2452,5;Bruno Matos
+Parceiros;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;27;0;RJ;Cartão de Crédito;C0314;V00323;3;Cancelada;1090;1090;Carolina Reis
+Parceiros;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;30;0;PR;Cartão de Crédito;C0458;V00073;3;Concluída;790;790;Heitor Campos
+Parceiros;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;17;1;SP;Boleto;C0161;V00452;1;Concluída;790;711;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;23;0;SP;Cartão de Crédito;C0233;V00877;1;Concluída;790;790;Diego Fontes
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;2;0;SP;Pix;C0729;V01036;1;Concluída;790;790;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;21;1;SP;Boleto;C0778;V00867;2;Cancelada;790;711;Aline Torres
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 1;março;17;0;RJ;Cartão de Crédito;C0308;V00324;1;Cancelada;790;790;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 1;março;23;2;RJ;Pix;C0312;V00603;1;Concluída;790;632;Giovana Leal
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 2;abril;23;5;GO;Boleto;C0033;V00288;3;Concluída;790;750,5;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;julho;8;0;SP;Boleto;C0222;V00120;3;Concluída;790;790;Aline Torres
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;julho;14;5;SP;Boleto Parcelado;C0194;V00514;6;Concluída;790;750,5;Carolina Reis
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;julho;23;1;RS;Boleto Parcelado;C0354;V00619;6;Concluída;790;711;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;7;2;RJ;Pix;C0418;V00656;1;Concluída;790;632;Elaine Prado
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;18;1;PE;Cartão de Crédito;C0393;V00169;1;Concluída;790;711;Aline Torres
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;4;0;MG;Pix;C0378;V00753;3;Reembolsada;790;790;Carolina Reis
+Parceiros;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;6;1;MG;Cartão de Crédito;C0686;V00299;3;Concluída;2760;2483,86;Aline Torres
+Parceiros;Idiomas;Inglês para Negócios;2025;Qtr 4;novembro;5;1;SP;Pix;C0009;V00180;1;Concluída;1390;1251;Giovana Leal
+Parceiros;Idiomas;Inglês para Negócios;2025;Qtr 4;dezembro;14;5;PE;Pix;C0482;V01104;6;Concluída;1390;1320,5;Fábio Nery
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 1;fevereiro;6;0;MG;Boleto Parcelado;C0084;V01103;12;Concluída;1390;1390;Fábio Nery
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 1;fevereiro;23;5;RS;Boleto Parcelado;C0367;V00827;10;Concluída;1390;1320,5;Fábio Nery
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;7;1;RJ;Pix;C0424;V00477;10;Concluída;1390;1251;Heitor Campos
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 2;maio;27;15;SP;Boleto;C0155;V00883;3;Concluída;1390;1181,5;Giovana Leal
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;9;5;GO;Pix;C0309;V00020;12;Concluída;1390;1320,5;Elaine Prado
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;25;5;RJ;Pix;C0282;V00240;6;Concluída;1390;1320,5;Bruno Matos
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;19;1;RJ;Cartão de Crédito;C0054;V00368;6;Cancelada;1390;1251;Giovana Leal
+Parceiros;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;23;1;SP;Boleto Parcelado;C0116;V00589;3;Reembolsada;5927;5334,63;Aline Torres
+Parceiros;Inovação;Design Thinking;2025;Qtr 4;outubro;30;0;BA;Boleto Parcelado;C0074;V00341;3;Concluída;690;690;Elaine Prado
+Parceiros;Inovação;Design Thinking;2025;Qtr 4;novembro;1;5;SP;Pix;C0055;V00912;1;Concluída;690;655,5;Carolina Reis
+Parceiros;Inovação;Design Thinking;2025;Qtr 4;dezembro;10;15;RJ;Boleto Parcelado;C0065;V00528;3;Concluída;2280;1937,72;Aline Torres
+Parceiros;Inovação;Design Thinking;2025;Qtr 4;dezembro;17;0;BA;Cartão de Crédito;C0646;V00777;6;Concluída;3450;3450;Bruno Matos
+Parceiros;Inovação;Design Thinking;2026;Qtr 1;janeiro;31;1;SP;Cartão de Crédito;C0248;V00214;1;Concluída;690;621;Heitor Campos
+Parceiros;Inovação;Design Thinking;2026;Qtr 3;julho;22;1;RJ;Pix;C0107;V00032;1;Concluída;690;621;Aline Torres
+Parceiros;Inovação;Design Thinking;2026;Qtr 3;setembro;16;0;RJ;Boleto Parcelado;C0669;V00655;10;Concluída;690;690;Diego Fontes
+Parceiros;Marketing;Marketing Digital;2025;Qtr 4;outubro;10;1;PE;Cartão de Crédito;C0640;V00740;1;Concluída;3028;2724,86;Carolina Reis
+Parceiros;Marketing;Marketing Digital;2025;Qtr 4;dezembro;13;5;SP;Pix;C0653;V00480;1;Concluída;4649;4417,02;Giovana Leal
+Parceiros;Marketing;Marketing Digital;2026;Qtr 1;janeiro;9;5;BA;Boleto;C0066;V00033;2;Concluída;950;902,5;Heitor Campos
+Parceiros;Marketing;Marketing Digital;2026;Qtr 2;abril;12;5;MG;Boleto;C0758;V00504;3;Reembolsada;3377;3207,76;Aline Torres
+Parceiros;Marketing;Marketing Digital;2026;Qtr 2;abril;24;0;RJ;Cartão de Crédito;C0291;V01028;1;Concluída;950;950;Elaine Prado
+Parceiros;Marketing;Marketing Digital;2026;Qtr 2;junho;15;0;RJ;Cartão de Crédito;C0257;V01007;1;Concluída;950;950;Carolina Reis
+Parceiros;Marketing;Marketing Digital;2026;Qtr 3;julho;13;5;MG;Pix;C0039;V00889;12;Concluída;3707;3521,52;Bruno Matos
+Parceiros;Marketing;Marketing Digital;2026;Qtr 3;setembro;25;0;RJ;Boleto Parcelado;C0741;V00629;6;Reembolsada;950;950;Carolina Reis
+Parceiros;Marketing;Marketing Digital;2026;Qtr 4;outubro;3;0;SP;Boleto Parcelado;C0237;V00879;6;Concluída;950;950;Aline Torres
+Parceiros;Marketing;Marketing Digital;2026;Qtr 4;outubro;15;15;SP;Pix;C0138;V00407;1;Concluída;950;807,5;Fábio Nery
+Parceiros;Marketing;Marketing Digital;2026;Qtr 4;outubro;17;0;PE;Cartão de Crédito;C0287;V00040;1;Concluída;950;950;Bruno Matos
+Parceiros;Marketing;Marketing Digital;2026;Qtr 4;outubro;22;5;MG;Boleto;C0341;V00357;2;Concluída;950;902,5;Bruno Matos
+Redes Sociais;Dados;Excel Avançado;2025;Qtr 4;outubro;7;0;SC;Boleto;C0488;V01010;2;Concluída;2590;2589,96;Aline Torres
+Redes Sociais;Dados;Excel Avançado;2025;Qtr 4;dezembro;18;5;BA;Boleto Parcelado;C0567;V00988;6;Concluída;890;845,5;Carolina Reis
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 1;março;20;2;GO;Boleto Parcelado;C0687;V00702;3;Concluída;890;712;Carolina Reis
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;abril;10;1;RS;Boleto;C0735;V00059;2;Concluída;890;801;Heitor Campos
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;abril;27;0;BA;Pix;C0231;V01038;1;Concluída;2511;2510,98;Diego Fontes
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;maio;9;2;GO;Cartão de Crédito;C0364;V01064;1;Concluída;890;712;Diego Fontes
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;maio;10;5;SP;Pix;C0780;V00876;6;Concluída;890;845,5;Carolina Reis
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;maio;23;0;BA;Boleto Parcelado;C0577;V01043;3;Concluída;890;890;Carolina Reis
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;junho;14;15;SP;Boleto Parcelado;C0238;V01061;10;Concluída;890;756,5;Carolina Reis
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 2;junho;24;2;MG;Boleto Parcelado;C0175;V00028;12;Concluída;890;712;Diego Fontes
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 3;julho;1;5;SC;Cartão de Crédito;C0511;V00018;1;Concluída;3422;3251,33;Elaine Prado
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 3;julho;21;1;SP;Pix;C0534;V00614;1;Concluída;890;801;Aline Torres
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 3;agosto;22;5;PR;Cartão de Crédito;C0059;V00115;1;Concluída;890;845,5;Elaine Prado
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 3;setembro;15;2;SP;Boleto Parcelado;C0531;V00999;12;Concluída;3678;2942,57;Elaine Prado
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 3;setembro;15;5;SP;Cartão de Crédito;C0413;V01030;12;Concluída;3391;3221,78;Diego Fontes
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 4;outubro;5;15;SP;Cartão de Crédito;C0192;V00108;1;Concluída;890;756,5;Aline Torres
+Redes Sociais;Dados;Excel Avançado;2026;Qtr 4;outubro;27;1;PE;Cartão de Crédito;C0078;V00277;1;Concluída;890;801;Giovana Leal
+Redes Sociais;Dados;Power BI Essencial;2025;Qtr 4;novembro;20;0;SP;Cartão de Crédito;C0218;V00868;1;Concluída;1190;1190;Bruno Matos
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 1;janeiro;16;0;SP;Boleto Parcelado;C0161;V00941;12;Concluída;1190;1190;Diego Fontes
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 1;janeiro;28;1;PR;Cartão de Crédito;C0410;V00968;10;Concluída;1190;1071;Bruno Matos
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 1;fevereiro;26;1;PR;Cartão de Crédito;C0372;V00759;3;Concluída;1190;1071;Bruno Matos
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 1;março;5;0;BA;Pix;C0251;V00931;1;Concluída;1190;1190;Giovana Leal
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 2;maio;23;0;SP;Boleto;C0564;V00728;2;Concluída;1190;1190;Fábio Nery
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 3;julho;10;5;SC;Cartão de Crédito;C0193;V00142;1;Concluída;1190;1130,5;Aline Torres
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 3;julho;12;5;SC;Pix;C0327;V00091;1;Concluída;1190;1130,5;Carolina Reis
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 3;setembro;10;1;SP;Boleto Parcelado;C0194;V01002;10;Concluída;1190;1071;Bruno Matos
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 3;setembro;19;5;SP;Boleto Parcelado;C0491;V00845;12;Concluída;1190;1130,5;Bruno Matos
+Redes Sociais;Dados;Power BI Essencial;2026;Qtr 4;outubro;11;5;RS;Cartão de Crédito;C0570;V00713;6;Cancelada;1190;1130,5;Elaine Prado
+Redes Sociais;Dados;Python para Dados;2026;Qtr 1;janeiro;6;5;SP;Boleto;C0631;V00772;2;Concluída;5903;5607,49;Carolina Reis
+Redes Sociais;Dados;Python para Dados;2026;Qtr 1;fevereiro;15;0;SP;Cartão de Crédito;C0664;V00009;1;Concluída;1290;1290;Fábio Nery
+Redes Sociais;Dados;Python para Dados;2026;Qtr 1;março;28;15;SC;Cartão de Crédito;C0316;V01097;12;Concluída;1290;1096,5;Diego Fontes
+Redes Sociais;Dados;Python para Dados;2026;Qtr 2;junho;6;0;PE;Cartão de Crédito;C0318;V00813;1;Concluída;3950;3950,15;Heitor Campos
+Redes Sociais;Dados;Python para Dados;2026;Qtr 3;setembro;6;0;SP;Pix;C0286;V00928;1;Concluída;1290;1290;Aline Torres
+Redes Sociais;Dados;SQL para Análise de Dados;2025;Qtr 4;outubro;5;1;SP;Boleto;C0608;V00145;1;Cancelada;990;891;Fábio Nery
+Redes Sociais;Dados;SQL para Análise de Dados;2025;Qtr 4;outubro;23;0;PR;Cartão de Crédito;C0498;V00802;1;Concluída;3189;3188,56;Bruno Matos
+Redes Sociais;Dados;SQL para Análise de Dados;2026;Qtr 1;janeiro;27;1;RJ;Cartão de Crédito;C0524;V00703;1;Concluída;990;891;Carolina Reis
+Redes Sociais;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;3;5;SC;Cartão de Crédito;C0427;V00807;1;Concluída;990;940,5;Bruno Matos
+Redes Sociais;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;18;5;MG;Boleto;C0207;V00250;1;Concluída;990;940,5;Aline Torres
+Redes Sociais;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;2;0;SP;Boleto;C0103;V00016;3;Concluída;990;990;Diego Fontes
+Redes Sociais;Dados;SQL para Análise de Dados;2026;Qtr 3;agosto;25;0;SP;Cartão de Crédito;C0053;V00379;10;Concluída;990;990;Fábio Nery
+Redes Sociais;Finanças;Finanças Pessoais;2025;Qtr 4;outubro;26;0;SP;Cartão de Crédito;C0516;V00857;1;Concluída;590;590;Bruno Matos
+Redes Sociais;Finanças;Finanças Pessoais;2025;Qtr 4;novembro;21;0;RS;Boleto;C0671;V01109;3;Concluída;590;590;Fábio Nery
+Redes Sociais;Finanças;Finanças Pessoais;2025;Qtr 4;novembro;25;0;RJ;Boleto Parcelado;C0543;V00390;6;Concluída;590;590;Carolina Reis
+Redes Sociais;Finanças;Finanças Pessoais;2025;Qtr 4;dezembro;4;0;CE;Boleto Parcelado;C0699;V00488;3;Concluída;590;590;Carolina Reis
+Redes Sociais;Finanças;Finanças Pessoais;2025;Qtr 4;dezembro;31;5;PR;Boleto;C0076;V00483;2;Concluída;590;560,5;Elaine Prado
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 1;janeiro;5;1;RJ;Boleto;C0054;V00985;3;Concluída;590;531;Heitor Campos
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 2;abril;1;5;SC;Cartão de Crédito;C0430;V00719;6;Concluída;590;560,5;Fábio Nery
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 2;abril;10;1;PR;Pix;C0174;V00441;1;Concluída;590;531;Diego Fontes
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 2;abril;19;0;MG;Cartão de Crédito;C0783;V00237;1;Concluída;590;590;Aline Torres
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 2;maio;10;1;RS;Pix;C0168;V00224;1;Concluída;590;531;Giovana Leal
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 2;junho;4;5;CE;Cartão de Crédito;C0512;V00010;3;Concluída;590;560,5;Fábio Nery
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;11;0;MG;Cartão de Crédito;C0776;V00659;1;Cancelada;590;590;Carolina Reis
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;17;1;PE;Cartão de Crédito;C0451;V00734;12;Concluída;590;531;Carolina Reis
+Redes Sociais;Finanças;Finanças Pessoais;2026;Qtr 4;outubro;16;5;CE;Boleto Parcelado;C0709;V00739;12;Concluída;590;560,5;Aline Torres
+Redes Sociais;Gestão;Gestão de Projetos;2025;Qtr 4;dezembro;1;0;RJ;Cartão de Crédito;C0196;V00398;12;Concluída;1090;1090;Bruno Matos
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;5;0;GO;Boleto Parcelado;C0177;V00951;10;Concluída;1090;1090;Heitor Campos
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 1;fevereiro;20;5;BA;Pix;C0684;V00335;1;Concluída;1090;1035,5;Carolina Reis
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 1;março;29;0;PR;Cartão de Crédito;C0509;V00436;3;Concluída;1090;1090;Carolina Reis
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 2;maio;13;0;RJ;Boleto Parcelado;C0623;V00718;3;Concluída;1090;1090;Heitor Campos
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 3;agosto;6;1;RJ;Boleto;C0099;V00665;3;Concluída;1090;981;Diego Fontes
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;11;5;MG;Boleto Parcelado;C0156;V00637;3;Concluída;2725;2588,75;Fábio Nery
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;15;1;BA;Cartão de Crédito;C0438;V00886;1;Concluída;4132;3719,01;Diego Fontes
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;12;1;RJ;Boleto;C0183;V00682;3;Reembolsada;3344;3009,38;Bruno Matos
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;28;5;SP;Pix;C0504;V01074;1;Concluída;1090;1035,5;Bruno Matos
+Redes Sociais;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;30;2;SC;Pix;C0720;V00809;3;Concluída;1090;872;Bruno Matos
+Redes Sociais;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;29;5;SP;Cartão de Crédito;C0379;V01022;12;Concluída;790;750,5;Carolina Reis
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;1;1;BA;Cartão de Crédito;C0320;V00392;12;Concluída;790;711;Diego Fontes
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;26;15;PR;Cartão de Crédito;C0317;V00117;1;Concluída;790;671,5;Elaine Prado
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 1;fevereiro;8;15;BA;Boleto Parcelado;C0071;V01044;6;Concluída;2865;2435,34;Carolina Reis
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 1;março;2;1;BA;Boleto Parcelado;C0326;V01017;10;Concluída;3407;3066,13;Aline Torres
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 1;março;4;15;PE;Pix;C0406;V00279;1;Concluída;790;671,5;Carolina Reis
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 2;abril;14;5;CE;Cartão de Crédito;C0020;V00343;1;Concluída;3916;3720,63;Giovana Leal
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 2;maio;9;5;MG;Cartão de Crédito;C0029;V00210;1;Concluída;790;750,5;Elaine Prado
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 3;julho;17;1;RS;Cartão de Crédito;C0422;V00002;3;Concluída;790;711;Diego Fontes
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;13;1;BA;Pix;C0499;V00586;10;Concluída;790;711;Diego Fontes
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;25;5;MG;Boleto;C0220;V00060;2;Concluída;790;750,5;Heitor Campos
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 4;outubro;2;5;MG;Boleto Parcelado;C0359;V01106;3;Concluída;790;750,5;Diego Fontes
+Redes Sociais;Gestão;Liderança e Equipes;2026;Qtr 4;outubro;25;1;SP;Boleto Parcelado;C0698;V00958;10;Concluída;790;711;Giovana Leal
+Redes Sociais;Idiomas;Inglês para Negócios;2025;Qtr 4;outubro;2;1;PE;Cartão de Crédito;C0256;V00004;12;Concluída;1390;1251;Carolina Reis
+Redes Sociais;Idiomas;Inglês para Negócios;2025;Qtr 4;novembro;23;5;SP;Pix;C0271;V00902;3;Concluída;1390;1320,5;Giovana Leal
+Redes Sociais;Idiomas;Inglês para Negócios;2025;Qtr 4;dezembro;21;1;GO;Boleto;C0718;V00434;1;Concluída;1390;1251;Bruno Matos
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 1;janeiro;25;1;RJ;Cartão de Crédito;C0648;V00895;6;Cancelada;1390;1251;Elaine Prado
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;2;15;PR;Cartão de Crédito;C0477;V01065;1;Concluída;4387;3729,09;Giovana Leal
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;13;5;BA;Boleto Parcelado;C0034;V00243;10;Concluída;1390;1320,5;Heitor Campos
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;17;5;MG;Boleto Parcelado;C0657;V00892;10;Concluída;1390;1320,5;Fábio Nery
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;30;1;RS;Cartão de Crédito;C0721;V00788;1;Concluída;1390;1251;Aline Torres
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 3;setembro;2;1;MG;Cartão de Crédito;C0284;V00189;1;Concluída;1390;1251;Carolina Reis
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 3;setembro;8;0;PE;Boleto Parcelado;C0603;V00233;3;Concluída;5592;5591,55;Fábio Nery
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;8;0;SP;Pix;C0696;V00836;1;Concluída;1390;1390;Aline Torres
+Redes Sociais;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;17;0;GO;Cartão de Crédito;C0242;V00155;1;Concluída;1390;1390;Aline Torres
+Redes Sociais;Inovação;Design Thinking;2025;Qtr 4;dezembro;13;5;MG;Cartão de Crédito;C0494;V00200;1;Cancelada;690;655,5;Aline Torres
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 1;fevereiro;5;0;PR;Boleto;C0419;V01141;1;Concluída;690;690;Aline Torres
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 1;fevereiro;22;1;SP;Boleto;C0662;V00251;1;Concluída;690;621;Giovana Leal
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 1;março;12;1;SP;Boleto Parcelado;C0374;V00608;3;Concluída;690;621;Carolina Reis
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 1;março;30;0;PR;Pix;C0342;V00989;1;Concluída;690;690;Diego Fontes
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 2;maio;14;0;RJ;Pix;C0680;V00271;1;Concluída;2888;2888,2;Carolina Reis
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 2;junho;12;5;MG;Cartão de Crédito;C0457;V00915;12;Concluída;690;655,5;Giovana Leal
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 2;junho;19;1;RJ;Cartão de Crédito;C0485;V00048;3;Concluída;690;621;Diego Fontes
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 3;julho;21;0;GO;Cartão de Crédito;C0417;V00130;10;Concluída;690;690;Fábio Nery
+Redes Sociais;Inovação;Design Thinking;2026;Qtr 3;setembro;1;15;BA;Boleto;C0550;V00875;3;Concluída;2825;2400,92;Fábio Nery
+Redes Sociais;Marketing;Marketing Digital;2025;Qtr 4;outubro;3;1;RJ;Cartão de Crédito;C0385;V01144;1;Concluída;950;855;Bruno Matos
+Redes Sociais;Marketing;Marketing Digital;2025;Qtr 4;novembro;24;1;MG;Cartão de Crédito;C0111;V00056;1;Cancelada;3188;2869,08;Giovana Leal
+Redes Sociais;Marketing;Marketing Digital;2025;Qtr 4;novembro;26;0;SP;Pix;C0606;V00549;1;Concluída;950;950;Heitor Campos
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;15;1;RJ;Pix;C0183;V00125;1;Concluída;950;855;Aline Torres
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 1;março;11;0;PE;Cartão de Crédito;C0305;V00696;1;Concluída;950;950;Carolina Reis
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 1;março;14;15;PR;Cartão de Crédito;C0435;V00141;1;Concluída;950;807,5;Aline Torres
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 1;março;22;0;PR;Cartão de Crédito;C0013;V01152;3;Concluída;950;950;Carolina Reis
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;abril;12;0;RJ;Cartão de Crédito;C0048;V00853;1;Concluída;4541;4540,71;Giovana Leal
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;abril;24;5;MG;Cartão de Crédito;C0558;V01133;1;Concluída;950;902,5;Heitor Campos
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;abril;30;1;SP;Cartão de Crédito;C0379;V00943;3;Concluída;950;855;Bruno Matos
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;maio;19;0;BA;Pix;C0310;V00930;6;Concluída;950;950;Diego Fontes
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;junho;7;2;MG;Boleto;C0175;V00950;1;Concluída;3966;3172,55;Diego Fontes
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;junho;12;0;RJ;Pix;C0252;V00587;1;Concluída;3021;3020,74;Carolina Reis
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 2;junho;26;1;MG;Cartão de Crédito;C0117;V00544;10;Concluída;950;855;Heitor Campos
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 3;agosto;18;0;MG;Pix;C0395;V00409;1;Concluída;950;950;Giovana Leal
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 3;agosto;24;1;RS;Pix;C0471;V00789;1;Concluída;950;855;Carolina Reis
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 3;agosto;26;5;PR;Cartão de Crédito;C0546;V00150;1;Concluída;950;902,5;Giovana Leal
+Redes Sociais;Marketing;Marketing Digital;2026;Qtr 4;outubro;27;1;PE;Cartão de Crédito;C0393;V00098;1;Concluída;950;855;Bruno Matos
+Site;Dados;Excel Avançado;2025;Qtr 4;outubro;4;5;MG;Cartão de Crédito;C0559;V00829;1;Concluída;890;845,5;Carolina Reis
+Site;Dados;Excel Avançado;2025;Qtr 4;outubro;23;0;RS;Cartão de Crédito;C0129;V00241;10;Concluída;890;890;Heitor Campos
+Site;Dados;Excel Avançado;2025;Qtr 4;outubro;28;0;PE;Boleto;C0791;V00393;3;Concluída;3145;3144,72;Fábio Nery
+Site;Dados;Excel Avançado;2025;Qtr 4;novembro;4;0;PE;Boleto;C0377;V00005;3;Concluída;890;890;Elaine Prado
+Site;Dados;Excel Avançado;2025;Qtr 4;novembro;8;0;RS;Boleto;C0399;V00152;3;Concluída;3259;3258,54;Diego Fontes
+Site;Dados;Excel Avançado;2025;Qtr 4;novembro;14;1;SC;Cartão de Crédito;C0685;V00856;1;Concluída;890;801;Aline Torres
+Site;Dados;Excel Avançado;2025;Qtr 4;novembro;17;0;PE;Cartão de Crédito;C0451;V01150;6;Concluída;890;890;Aline Torres
+Site;Dados;Excel Avançado;2025;Qtr 4;dezembro;2;5;RJ;Boleto Parcelado;C0584;V00575;10;Concluída;890;845,5;Heitor Campos
+Site;Dados;Excel Avançado;2025;Qtr 4;dezembro;11;5;RJ;Cartão de Crédito;C0581;V00677;1;Concluída;890;845,5;Aline Torres
+Site;Dados;Excel Avançado;2026;Qtr 1;janeiro;7;15;RS;Pix;C0739;V00858;1;Concluída;890;756,5;Carolina Reis
+Site;Dados;Excel Avançado;2026;Qtr 1;fevereiro;4;0;SP;Cartão de Crédito;C0181;V00428;10;Concluída;890;890;Carolina Reis
+Site;Dados;Excel Avançado;2026;Qtr 2;abril;4;0;MG;Boleto;C0150;V00801;1;Concluída;3378;3377,64;Giovana Leal
+Site;Dados;Excel Avançado;2026;Qtr 2;abril;6;5;PR;Boleto Parcelado;C0041;V00887;6;Concluída;890;845,5;Fábio Nery
+Site;Dados;Excel Avançado;2026;Qtr 2;abril;8;1;MG;Boleto;C0381;V00290;2;Concluída;890;801;Carolina Reis
+Site;Dados;Excel Avançado;2026;Qtr 2;abril;10;1;PR;Boleto;C0733;V00563;1;Concluída;890;801;Aline Torres
+Site;Dados;Excel Avançado;2026;Qtr 2;abril;28;0;MG;Pix;C0164;V00594;1;Concluída;890;890;Giovana Leal
+Site;Dados;Excel Avançado;2026;Qtr 2;maio;21;0;CE;Cartão de Crédito;C0455;V00092;10;Concluída;890;890;Heitor Campos
+Site;Dados;Excel Avançado;2026;Qtr 2;maio;21;0;PE;Boleto;C0160;V00923;2;Concluída;2225;2225;Aline Torres
+Site;Dados;Excel Avançado;2026;Qtr 2;maio;22;0;RJ;Boleto;C0334;V00644;1;Concluída;890;890;Aline Torres
+Site;Dados;Excel Avançado;2026;Qtr 3;julho;1;5;MG;Boleto;C0714;V00828;1;Reembolsada;4088;3883,97;Giovana Leal
+Site;Dados;Excel Avançado;2026;Qtr 3;julho;4;0;MG;Boleto;C0288;V00382;2;Concluída;2327;2326,82;Fábio Nery
+Site;Dados;Excel Avançado;2026;Qtr 3;julho;4;1;SP;Cartão de Crédito;C0621;V00675;3;Concluída;890;801;Fábio Nery
+Site;Dados;Excel Avançado;2026;Qtr 3;setembro;21;15;RJ;Cartão de Crédito;C0276;V00022;1;Concluída;890;756,5;Bruno Matos
+Site;Dados;Excel Avançado;2026;Qtr 4;outubro;5;0;RJ;Pix;C0212;V00292;1;Concluída;890;890;Fábio Nery
+Site;Dados;Excel Avançado;2026;Qtr 4;outubro;23;1;SP;Boleto Parcelado;C0729;V00604;12;Concluída;890;801;Aline Torres
+Site;Dados;Excel Avançado;2026;Qtr 4;outubro;26;1;MG;Boleto;C0766;V00439;3;Concluída;890;801;Carolina Reis
+Site;Dados;Power BI Essencial;2025;Qtr 4;outubro;1;1;RJ;Boleto;C0651;V01085;1;Concluída;4758;4282,62;Carolina Reis
+Site;Dados;Power BI Essencial;2025;Qtr 4;outubro;11;1;PR;Boleto;C0315;V00457;2;Cancelada;1190;1071;Giovana Leal
+Site;Dados;Power BI Essencial;2025;Qtr 4;outubro;15;0;PR;Pix;C0369;V00124;1;Concluída;4234;4234,26;Elaine Prado
+Site;Dados;Power BI Essencial;2025;Qtr 4;novembro;1;0;RJ;Cartão de Crédito;C0332;V01121;1;Concluída;1190;1190;Heitor Campos
+Site;Dados;Power BI Essencial;2025;Qtr 4;novembro;30;1;RJ;Boleto Parcelado;C0002;V00400;6;Concluída;1190;1071;Fábio Nery
+Site;Dados;Power BI Essencial;2026;Qtr 1;janeiro;15;5;SP;Cartão de Crédito;C0493;V00364;1;Concluída;1190;1130,5;Fábio Nery
+Site;Dados;Power BI Essencial;2026;Qtr 1;janeiro;31;5;SP;Cartão de Crédito;C0490;V00952;1;Cancelada;1190;1130,5;Carolina Reis
+Site;Dados;Power BI Essencial;2026;Qtr 1;fevereiro;18;15;SP;Boleto;C0120;V00148;3;Concluída;1190;1011,5;Bruno Matos
+Site;Dados;Power BI Essencial;2026;Qtr 1;fevereiro;21;2;RJ;Boleto Parcelado;C0146;V00891;6;Concluída;1190;952;Aline Torres
+Site;Dados;Power BI Essencial;2026;Qtr 1;fevereiro;27;5;CE;Boleto Parcelado;C0560;V00430;3;Concluída;1190;1130,5;Fábio Nery
+Site;Dados;Power BI Essencial;2026;Qtr 1;março;21;1;SP;Boleto Parcelado;C0439;V00994;10;Cancelada;5882;5294,12;Bruno Matos
+Site;Dados;Power BI Essencial;2026;Qtr 1;março;31;0;GO;Cartão de Crédito;C0736;V00275;3;Concluída;3934;3933,74;Fábio Nery
+Site;Dados;Power BI Essencial;2026;Qtr 1;março;31;15;SP;Cartão de Crédito;C0604;V00684;1;Concluída;1190;1011,5;Diego Fontes
+Site;Dados;Power BI Essencial;2026;Qtr 2;abril;9;1;RJ;Cartão de Crédito;C0711;V00623;3;Concluída;1190;1071;Aline Torres
+Site;Dados;Power BI Essencial;2026;Qtr 2;maio;8;1;RJ;Pix;C0104;V00113;1;Concluída;1190;1071;Aline Torres
+Site;Dados;Power BI Essencial;2026;Qtr 2;junho;5;0;RJ;Cartão de Crédito;C0772;V00633;1;Concluída;1190;1190;Aline Torres
+Site;Dados;Power BI Essencial;2026;Qtr 3;julho;9;1;RJ;Cartão de Crédito;C0258;V00687;1;Concluída;1190;1071;Giovana Leal
+Site;Dados;Power BI Essencial;2026;Qtr 3;agosto;13;15;GO;Cartão de Crédito;C0364;V00569;12;Concluída;1190;1011,5;Carolina Reis
+Site;Dados;Power BI Essencial;2026;Qtr 3;setembro;11;5;SP;Pix;C0569;V00748;1;Concluída;1190;1130,5;Fábio Nery
+Site;Dados;Power BI Essencial;2026;Qtr 3;setembro;19;15;SP;Boleto;C0167;V00796;2;Concluída;4534;3853,99;Giovana Leal
+Site;Dados;Power BI Essencial;2026;Qtr 4;outubro;4;0;SP;Pix;C0289;V00413;1;Concluída;1190;1190;Heitor Campos
+Site;Dados;Python para Dados;2025;Qtr 4;outubro;13;15;MG;Pix;C0254;V00287;1;Concluída;1290;1096,5;Fábio Nery
+Site;Dados;Python para Dados;2025;Qtr 4;outubro;28;5;GO;Pix;C0575;V00584;12;Concluída;1290;1225,5;Carolina Reis
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;9;0;SP;Cartão de Crédito;C0760;V00751;3;Concluída;1290;1290;Aline Torres
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;17;5;SP;Boleto;C0267;V00710;2;Concluída;4486;4262,16;Diego Fontes
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;19;0;RS;Boleto;C0459;V00542;1;Concluída;1290;1290;Heitor Campos
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;20;2;GO;Cartão de Crédito;C0587;V01091;1;Concluída;6350;5080,04;Heitor Campos
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;25;0;CE;Boleto;C0742;V00351;2;Concluída;1290;1290;Giovana Leal
+Site;Dados;Python para Dados;2025;Qtr 4;novembro;28;5;RJ;Cartão de Crédito;C0717;V00011;3;Concluída;1290;1225,5;Aline Torres
+Site;Dados;Python para Dados;2025;Qtr 4;dezembro;16;0;PR;Boleto Parcelado;C0015;V00386;10;Concluída;1290;1290;Heitor Campos
+Site;Dados;Python para Dados;2025;Qtr 4;dezembro;31;15;SP;Boleto Parcelado;C0224;V00229;12;Concluída;1290;1096,5;Bruno Matos
+Site;Dados;Python para Dados;2026;Qtr 1;janeiro;5;5;BA;Boleto Parcelado;C0074;V01161;10;Concluída;1290;1225,5;Giovana Leal
+Site;Dados;Python para Dados;2026;Qtr 1;fevereiro;12;5;RS;Boleto Parcelado;C0216;V01018;10;Concluída;4851;4608,21;Elaine Prado
+Site;Dados;Python para Dados;2026;Qtr 1;março;4;0;RS;Cartão de Crédito;C0501;V00654;1;Concluída;1290;1290;Diego Fontes
+Site;Dados;Python para Dados;2026;Qtr 1;março;30;2;SP;Boleto;C0003;V00736;1;Concluída;1290;1032;Diego Fontes
+Site;Dados;Python para Dados;2026;Qtr 2;abril;20;0;SP;Cartão de Crédito;C0596;V00449;10;Concluída;1290;1290;Aline Torres
+Site;Dados;Python para Dados;2026;Qtr 2;maio;13;15;SP;Cartão de Crédito;C0744;V00112;1;Cancelada;1290;1096,5;Carolina Reis
+Site;Dados;Python para Dados;2026;Qtr 3;agosto;11;5;MG;Pix;C0017;V01094;1;Concluída;1290;1225,5;Giovana Leal
+Site;Dados;Python para Dados;2026;Qtr 3;agosto;20;0;SP;Boleto Parcelado;C0199;V00957;3;Cancelada;1290;1290;Giovana Leal
+Site;Dados;Python para Dados;2026;Qtr 3;agosto;21;5;RJ;Cartão de Crédito;C0273;V00195;1;Concluída;1290;1225,5;Giovana Leal
+Site;Dados;Python para Dados;2026;Qtr 3;agosto;21;0;SC;Cartão de Crédito;C0605;V01025;1;Concluída;1290;1290;Heitor Campos
+Site;Dados;Python para Dados;2026;Qtr 3;setembro;24;15;SP;Boleto;C0011;V00147;2;Concluída;3225;2741,25;Diego Fontes
+Site;Dados;Python para Dados;2026;Qtr 4;outubro;7;15;RJ;Boleto;C0130;V00649;1;Concluída;4163;3538,95;Aline Torres
+Site;Dados;Python para Dados;2026;Qtr 4;outubro;18;5;BA;Pix;C0748;V00289;1;Concluída;1290;1225,5;Bruno Matos
+Site;Dados;Python para Dados;2026;Qtr 4;outubro;21;15;BA;Pix;C0249;V00844;3;Cancelada;1290;1096,5;Bruno Matos
+Site;Dados;SQL para Análise de Dados;2025;Qtr 4;outubro;24;5;BA;Pix;C0646;V00261;3;Concluída;3402;3231,88;Bruno Matos
+Site;Dados;SQL para Análise de Dados;2025;Qtr 4;novembro;3;5;SP;Cartão de Crédito;C0205;V00420;12;Concluída;990;940,5;Fábio Nery
+Site;Dados;SQL para Análise de Dados;2025;Qtr 4;novembro;13;15;GO;Cartão de Crédito;C0038;V00330;1;Concluída;990;841,5;Carolina Reis
+Site;Dados;SQL para Análise de Dados;2025;Qtr 4;novembro;20;5;SP;Cartão de Crédito;C0213;V00373;1;Concluída;990;940,5;Diego Fontes
+Site;Dados;SQL para Análise de Dados;2025;Qtr 4;dezembro;12;0;GO;Boleto Parcelado;C0587;V00689;10;Concluída;990;990;Heitor Campos
+Site;Dados;SQL para Análise de Dados;2026;Qtr 1;fevereiro;15;0;RJ;Cartão de Crédito;C0767;V00566;12;Cancelada;990;990;Fábio Nery
+Site;Dados;SQL para Análise de Dados;2026;Qtr 1;fevereiro;15;5;SP;Pix;C0535;V00572;12;Concluída;4950;4702,5;Bruno Matos
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;2;0;MG;Boleto;C0254;V00701;1;Concluída;990;990;Carolina Reis
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;4;0;PR;Cartão de Crédito;C0519;V00959;1;Concluída;990;990;Elaine Prado
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;abril;28;0;SP;Boleto;C0056;V00937;1;Concluída;990;990;Heitor Campos
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;22;0;RS;Cartão de Crédito;C0750;V00690;12;Concluída;990;990;Elaine Prado
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;24;5;SP;Cartão de Crédito;C0759;V00440;6;Concluída;3956;3758,29;Fábio Nery
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;16;0;SP;Cartão de Crédito;C0097;V01153;1;Concluída;990;990;Carolina Reis
+Site;Dados;SQL para Análise de Dados;2026;Qtr 2;junho;28;5;BA;Boleto;C0092;V01060;3;Cancelada;990;940,5;Diego Fontes
+Site;Dados;SQL para Análise de Dados;2026;Qtr 3;julho;11;15;SP;Boleto;C0268;V00852;3;Concluída;990;841,5;Fábio Nery
+Site;Dados;SQL para Análise de Dados;2026;Qtr 3;agosto;10;0;RJ;Pix;C0166;V00529;1;Concluída;990;990;Diego Fontes
+Site;Dados;SQL para Análise de Dados;2026;Qtr 3;agosto;21;0;CE;Cartão de Crédito;C0496;V00234;1;Concluída;3537;3537,11;Fábio Nery
+Site;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;10;2;SC;Cartão de Crédito;C0190;V00470;3;Concluída;990;792;Elaine Prado
+Site;Dados;SQL para Análise de Dados;2026;Qtr 4;outubro;3;15;SP;Cartão de Crédito;C0449;V00832;1;Concluída;2594;2205,21;Heitor Campos
+Site;Dados;SQL para Análise de Dados;2026;Qtr 4;outubro;5;15;SP;Cartão de Crédito;C0730;V00513;1;Concluída;2475;2103,75;Bruno Matos
+Site;Finanças;Finanças Pessoais;2025;Qtr 4;dezembro;26;15;SP;Pix;C0103;V00967;1;Concluída;590;501,5;Aline Torres
+Site;Finanças;Finanças Pessoais;2026;Qtr 1;janeiro;10;15;SP;Boleto Parcelado;C0116;V00253;12;Concluída;590;501,5;Fábio Nery
+Site;Finanças;Finanças Pessoais;2026;Qtr 1;fevereiro;3;5;SP;Pix;C0035;V00167;1;Reembolsada;590;560,5;Diego Fontes
+Site;Finanças;Finanças Pessoais;2026;Qtr 1;fevereiro;14;0;RS;Cartão de Crédito;C0532;V00053;10;Reembolsada;590;590;Heitor Campos
+Site;Finanças;Finanças Pessoais;2026;Qtr 1;março;8;0;SP;Boleto;C0263;V00285;2;Concluída;590;590;Diego Fontes
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;abril;15;5;PR;Boleto;C0015;V00948;1;Concluída;590;560,5;Carolina Reis
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;maio;6;1;RJ;Cartão de Crédito;C0283;V00733;1;Concluída;2208;1986,82;Fábio Nery
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;maio;23;0;SP;Boleto;C0624;V00217;3;Concluída;590;590;Heitor Campos
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;junho;21;0;PE;Pix;C0299;V00664;1;Concluída;2339;2339,1;Carolina Reis
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;junho;28;0;MG;Cartão de Crédito;C0296;V00819;6;Concluída;590;590;Elaine Prado
+Site;Finanças;Finanças Pessoais;2026;Qtr 2;junho;30;1;SP;Boleto Parcelado;C0058;V00814;12;Concluída;2608;2347,43;Giovana Leal
+Site;Finanças;Finanças Pessoais;2026;Qtr 3;julho;5;2;SP;Boleto Parcelado;C0106;V00406;3;Concluída;2089;1671,07;Fábio Nery
+Site;Finanças;Finanças Pessoais;2026;Qtr 3;julho;6;0;MG;Pix;C0426;V00990;1;Concluída;2844;2843,71;Bruno Matos
+Site;Finanças;Finanças Pessoais;2026;Qtr 3;julho;8;1;RJ;Cartão de Crédito;C0360;V00573;1;Concluída;1814;1633,04;Elaine Prado
+Site;Finanças;Finanças Pessoais;2026;Qtr 3;agosto;14;1;CE;Pix;C0250;V00126;1;Concluída;590;531;Aline Torres
+Site;Finanças;Finanças Pessoais;2026;Qtr 4;outubro;31;5;SP;Boleto Parcelado;C0479;V00360;3;Concluída;2417;2296,17;Elaine Prado
+Site;Gestão;Gestão de Projetos;2025;Qtr 4;outubro;4;15;PE;Cartão de Crédito;C0632;V00209;12;Concluída;1090;926,5;Bruno Matos
+Site;Gestão;Gestão de Projetos;2025;Qtr 4;novembro;19;5;SP;Cartão de Crédito;C0449;V00779;6;Concluída;1090;1035,5;Aline Torres
+Site;Gestão;Gestão de Projetos;2025;Qtr 4;dezembro;9;15;SP;Boleto;C0102;V00198;1;Concluída;1090;926,5;Elaine Prado
+Site;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;1;0;RJ;Pix;C0637;V00374;1;Concluída;1090;1090;Elaine Prado
+Site;Gestão;Gestão de Projetos;2026;Qtr 2;junho;3;5;RJ;Pix;C0408;V01039;3;Concluída;1090;1035,5;Bruno Matos
+Site;Gestão;Gestão de Projetos;2026;Qtr 2;junho;15;2;SC;Boleto Parcelado;C0010;V00602;10;Concluída;1090;872;Heitor Campos
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;julho;3;0;RS;Pix;C0683;V01015;12;Concluída;3872;3871,62;Carolina Reis
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;julho;20;15;GO;Pix;C0687;V00906;10;Concluída;1090;926,5;Elaine Prado
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;agosto;16;5;RJ;Pix;C0375;V00340;1;Concluída;1090;1035,5;Heitor Campos
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;agosto;26;1;SP;Cartão de Crédito;C0784;V01067;1;Concluída;3450;3105,05;Aline Torres
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;14;2;BA;Cartão de Crédito;C0034;V00717;1;Concluída;1090;872;Heitor Campos
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;18;1;SP;Pix;C0095;V00467;1;Concluída;1090;981;Giovana Leal
+Site;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;25;0;RJ;Cartão de Crédito;C0674;V00697;6;Concluída;1090;1090;Fábio Nery
+Site;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;13;5;SC;Cartão de Crédito;C0050;V00576;12;Concluída;3738;3551,48;Giovana Leal
+Site;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;29;1;SC;Cartão de Crédito;C0537;V00503;1;Cancelada;4091;3682,23;Fábio Nery
+Site;Gestão;Gestão de Projetos;2026;Qtr 4;outubro;31;5;PE;Boleto;C0603;V01029;3;Concluída;1090;1035,5;Fábio Nery
+Site;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;13;1;PE;Boleto Parcelado;C0255;V00202;10;Concluída;790;711;Carolina Reis
+Site;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;29;0;PR;Cartão de Crédito;C0635;V00058;1;Concluída;3299;3299,11;Diego Fontes
+Site;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;31;15;BA;Boleto;C0069;V00223;1;Concluída;3127;2658,23;Elaine Prado
+Site;Gestão;Liderança e Equipes;2026;Qtr 1;janeiro;31;5;RJ;Pix;C0133;V00642;3;Concluída;3950;3752,5;Elaine Prado
+Site;Gestão;Liderança e Equipes;2026;Qtr 1;fevereiro;14;0;SP;Boleto;C0650;V00403;2;Concluída;790;790;Elaine Prado
+Site;Gestão;Liderança e Equipes;2026;Qtr 1;março;3;2;RS;Cartão de Crédito;C0586;V00974;1;Concluída;790;632;Giovana Leal
+Site;Gestão;Liderança e Equipes;2026;Qtr 2;abril;9;2;SP;Pix;C0179;V00518;12;Concluída;2797;2237,92;Bruno Matos
+Site;Gestão;Liderança e Equipes;2026;Qtr 2;maio;2;0;RJ;Boleto;C0700;V00031;2;Concluída;2910;2910,4;Aline Torres
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;julho;1;5;SP;Cartão de Crédito;C0592;V00914;12;Concluída;790;750,5;Giovana Leal
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;julho;7;1;RJ;Cartão de Crédito;C0080;V01053;10;Concluída;790;711;Heitor Campos
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;julho;20;0;SP;Pix;C0481;V00088;1;Concluída;2235;2235,41;Bruno Matos
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;17;0;MG;Boleto;C0260;V00078;3;Concluída;790;790;Heitor Campos
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;24;1;SP;Cartão de Crédito;C0127;V00094;3;Concluída;790;711;Giovana Leal
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;24;0;SP;Pix;C0525;V00935;1;Concluída;3537;3537,48;Fábio Nery
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;26;1;RJ;Pix;C0188;V00482;1;Cancelada;790;711;Elaine Prado
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;8;1;RS;Pix;C0431;V00956;6;Concluída;790;711;Carolina Reis
+Site;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;21;0;RJ;Boleto Parcelado;C0448;V00871;12;Concluída;790;790;Fábio Nery
+Site;Gestão;Liderança e Equipes;2026;Qtr 4;outubro;31;1;PE;Boleto Parcelado;C0462;V00491;3;Concluída;790;711;Giovana Leal
+Site;Idiomas;Inglês para Negócios;2025;Qtr 4;outubro;25;5;RJ;Cartão de Crédito;C0159;V01130;1;Concluída;1390;1320,5;Giovana Leal
+Site;Idiomas;Inglês para Negócios;2025;Qtr 4;outubro;27;0;PR;Boleto Parcelado;C0609;V00061;6;Concluída;1390;1390;Carolina Reis
+Site;Idiomas;Inglês para Negócios;2025;Qtr 4;novembro;11;15;PE;Cartão de Crédito;C0625;V01124;1;Concluída;1390;1181,5;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2025;Qtr 4;dezembro;14;1;SP;Boleto Parcelado;C0765;V00462;6;Concluída;1390;1251;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2025;Qtr 4;dezembro;30;0;SP;Cartão de Crédito;C0713;V00547;1;Concluída;1390;1390;Giovana Leal
+Site;Idiomas;Inglês para Negócios;2026;Qtr 1;janeiro;27;5;SP;Cartão de Crédito;C0266;V00551;1;Reembolsada;4488;4263,41;Giovana Leal
+Site;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;17;0;PR;Pix;C0573;V00561;3;Concluída;6194;6193,52;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;25;1;RJ;Boleto;C0166;V00947;3;Concluída;1390;1251;Diego Fontes
+Site;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;28;0;RS;Cartão de Crédito;C0532;V00919;3;Concluída;6398;6398,04;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 2;maio;27;5;RJ;Cartão de Crédito;C0195;V00679;3;Concluída;1390;1320,5;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;30;1;RJ;Pix;C0101;V00256;10;Concluída;1390;1251;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;5;15;SP;Boleto Parcelado;C0553;V00949;12;Concluída;1390;1181,5;Aline Torres
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;11;5;RJ;Cartão de Crédito;C0134;V00339;1;Concluída;1390;1320,5;Aline Torres
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;18;1;PR;Pix;C0483;V00216;10;Concluída;1390;1251;Aline Torres
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;julho;23;1;SC;Boleto;C0676;V00758;2;Concluída;1390;1251;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;4;0;RJ;Cartão de Crédito;C0019;V00711;3;Concluída;1390;1390;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;6;0;SP;Cartão de Crédito;C0621;V01105;1;Cancelada;1390;1390;Elaine Prado
+Site;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;10;0;SP;Boleto Parcelado;C0602;V00160;3;Concluída;4494;4494,09;Carolina Reis
+Site;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;5;1;MG;Cartão de Crédito;C0425;V01119;1;Concluída;1390;1251;Giovana Leal
+Site;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;6;0;BA;Pix;C0476;V01156;3;Cancelada;5566;5566,03;Fábio Nery
+Site;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;10;0;RJ;Cartão de Crédito;C0743;V00376;3;Concluída;1390;1390;Fábio Nery
+Site;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;13;0;SP;Pix;C0563;V00899;1;Concluída;3900;3899,54;Fábio Nery
+Site;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;17;5;SP;Pix;C0760;V00070;1;Concluída;1390;1320,5;Bruno Matos
+Site;Inovação;Design Thinking;2025;Qtr 4;outubro;19;0;PE;Boleto Parcelado;C0265;V00212;10;Concluída;690;690;Diego Fontes
+Site;Inovação;Design Thinking;2025;Qtr 4;dezembro;6;1;PR;Boleto Parcelado;C0290;V00177;10;Concluída;690;621;Fábio Nery
+Site;Inovação;Design Thinking;2025;Qtr 4;dezembro;6;0;RJ;Pix;C0581;V00516;3;Concluída;690;690;Giovana Leal
+Site;Inovação;Design Thinking;2026;Qtr 1;janeiro;3;15;GO;Pix;C0599;V00030;1;Concluída;690;586,5;Giovana Leal
+Site;Inovação;Design Thinking;2026;Qtr 1;janeiro;24;0;BA;Cartão de Crédito;C0380;V00706;3;Concluída;690;690;Carolina Reis
+Site;Inovação;Design Thinking;2026;Qtr 1;janeiro;31;0;SP;Cartão de Crédito;C0271;V00026;3;Concluída;690;690;Heitor Campos
+Site;Inovação;Design Thinking;2026;Qtr 2;abril;3;0;PE;Boleto;C0229;V00322;3;Concluída;690;690;Diego Fontes
+Site;Inovação;Design Thinking;2026;Qtr 2;abril;29;0;SP;Pix;C0300;V00969;1;Cancelada;2589;2589,39;Giovana Leal
+Site;Inovação;Design Thinking;2026;Qtr 2;junho;28;0;MG;Boleto;C0682;V00311;3;Concluída;690;690;Fábio Nery
+Site;Inovação;Design Thinking;2026;Qtr 3;julho;14;5;BA;Pix;C0008;V00598;1;Concluída;690;655,5;Diego Fontes
+Site;Inovação;Design Thinking;2026;Qtr 3;julho;24;0;MG;Boleto Parcelado;C0776;V00246;3;Concluída;690;690;Diego Fontes
+Site;Inovação;Design Thinking;2026;Qtr 3;agosto;29;0;SP;Cartão de Crédito;C0490;V00266;3;Concluída;690;690;Bruno Matos
+Site;Inovação;Design Thinking;2026;Qtr 3;setembro;7;5;RJ;Cartão de Crédito;C0552;V00870;12;Concluída;690;655,5;Carolina Reis
+Site;Inovação;Design Thinking;2026;Qtr 3;setembro;13;5;SP;Cartão de Crédito;C0514;V00825;6;Concluída;690;655,5;Carolina Reis
+Site;Inovação;Design Thinking;2026;Qtr 4;outubro;19;2;SC;Boleto;C0235;V00756;3;Concluída;690;552;Giovana Leal
+Site;Inovação;Design Thinking;2026;Qtr 4;outubro;19;5;SP;Boleto;C0137;V00038;1;Cancelada;1993;1893,44;Heitor Campos
+Site;Marketing;Marketing Digital;2025;Qtr 4;dezembro;7;5;MG;Pix;C0762;V00955;1;Concluída;950;902,5;Heitor Campos
+Site;Marketing;Marketing Digital;2025;Qtr 4;dezembro;17;15;SP;Cartão de Crédito;C0412;V01057;3;Concluída;950;807,5;Elaine Prado
+Site;Marketing;Marketing Digital;2025;Qtr 4;dezembro;29;0;RJ;Cartão de Crédito;C0241;V00658;1;Concluída;950;950;Aline Torres
+Site;Marketing;Marketing Digital;2026;Qtr 1;janeiro;15;15;SP;Boleto Parcelado;C0045;V00929;3;Cancelada;950;807,5;Aline Torres
+Site;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;20;15;SP;Cartão de Crédito;C0617;V00283;1;Concluída;3005;2554,19;Fábio Nery
+Site;Marketing;Marketing Digital;2026;Qtr 1;março;31;15;MG;Cartão de Crédito;C0515;V00694;1;Concluída;950;807,5;Fábio Nery
+Site;Marketing;Marketing Digital;2026;Qtr 1;março;31;5;MG;Pix;C0786;V00358;1;Concluída;3311;3145,08;Aline Torres
+Site;Marketing;Marketing Digital;2026;Qtr 2;abril;3;1;RS;Boleto;C0399;V00817;3;Concluída;950;855;Heitor Campos
+Site;Marketing;Marketing Digital;2026;Qtr 2;maio;21;15;PE;Boleto Parcelado;C0636;V00537;10;Concluída;950;807,5;Giovana Leal
+Site;Marketing;Marketing Digital;2026;Qtr 2;junho;5;0;MG;Cartão de Crédito;C0228;V00588;6;Concluída;950;950;Heitor Campos
+Site;Marketing;Marketing Digital;2026;Qtr 3;julho;11;2;BA;Cartão de Crédito;C0042;V00097;1;Cancelada;950;760;Heitor Campos
+Site;Marketing;Marketing Digital;2026;Qtr 3;julho;15;1;RJ;Cartão de Crédito;C0463;V01014;3;Reembolsada;950;855;Fábio Nery
+Site;Marketing;Marketing Digital;2026;Qtr 3;julho;24;1;PE;Pix;C0278;V00611;1;Concluída;950;855;Fábio Nery
+Site;Marketing;Marketing Digital;2026;Qtr 3;agosto;3;15;SP;Pix;C0649;V00175;1;Concluída;4406;3744,72;Bruno Matos
+Site;Marketing;Marketing Digital;2026;Qtr 3;agosto;9;1;SC;Boleto;C0777;V01005;3;Concluída;3920;3527,68;Carolina Reis
+Site;Marketing;Marketing Digital;2026;Qtr 3;setembro;12;1;PR;Pix;C0298;V00102;1;Concluída;950;855;Diego Fontes
+Site;Marketing;Marketing Digital;2026;Qtr 4;outubro;16;0;SP;Pix;C0594;V00235;6;Reembolsada;2802;2802,18;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2025;Qtr 4;outubro;3;0;SP;Boleto;C0003;V00349;2;Concluída;890;890;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2025;Qtr 4;novembro;18;2;SP;Pix;C0773;V00843;1;Concluída;3382;2705,7;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2025;Qtr 4;novembro;24;5;SP;Boleto;C0343;V00907;2;Concluída;890;845,5;Elaine Prado
+Time Comercial;Dados;Excel Avançado;2025;Qtr 4;dezembro;29;1;PR;Boleto;C0397;V00580;1;Concluída;890;801;Diego Fontes
+Time Comercial;Dados;Excel Avançado;2026;Qtr 1;fevereiro;4;1;PR;Boleto Parcelado;C0601;V00570;10;Concluída;890;801;Heitor Campos
+Time Comercial;Dados;Excel Avançado;2026;Qtr 1;fevereiro;9;15;PE;Cartão de Crédito;C0169;V00741;1;Cancelada;890;756,5;Diego Fontes
+Time Comercial;Dados;Excel Avançado;2026;Qtr 1;março;5;2;RJ;Cartão de Crédito;C0712;V00749;3;Concluída;4295;3436,04;Heitor Campos
+Time Comercial;Dados;Excel Avançado;2026;Qtr 1;março;14;0;RJ;Boleto Parcelado;C0600;V00231;6;Concluída;890;890;Diego Fontes
+Time Comercial;Dados;Excel Avançado;2026;Qtr 1;março;15;2;MG;Boleto;C0762;V00391;3;Concluída;890;712;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2026;Qtr 2;abril;25;0;MG;Boleto;C0040;V01088;2;Reembolsada;2997;2997,26;Giovana Leal
+Time Comercial;Dados;Excel Avançado;2026;Qtr 2;junho;13;5;MG;Cartão de Crédito;C0618;V00618;1;Cancelada;3038;2885,66;Elaine Prado
+Time Comercial;Dados;Excel Avançado;2026;Qtr 3;julho;17;5;MG;Pix;C0060;V00417;12;Concluída;2452;2329,03;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2026;Qtr 3;agosto;13;2;PR;Cartão de Crédito;C0047;V01058;1;Concluída;890;712;Diego Fontes
+Time Comercial;Dados;Excel Avançado;2026;Qtr 3;agosto;30;1;SP;Boleto Parcelado;C0444;V00672;3;Concluída;3624;3261,42;Fábio Nery
+Time Comercial;Dados;Excel Avançado;2026;Qtr 3;setembro;7;0;SP;Cartão de Crédito;C0023;V00497;10;Concluída;2713;2713,48;Diego Fontes
+Time Comercial;Dados;Excel Avançado;2026;Qtr 3;setembro;12;5;CE;Pix;C0043;V00370;6;Concluída;3359;3190,58;Bruno Matos
+Time Comercial;Dados;Excel Avançado;2026;Qtr 4;outubro;30;5;GO;Pix;C0790;V00024;1;Concluída;890;845,5;Fábio Nery
+Time Comercial;Dados;Power BI Essencial;2025;Qtr 4;novembro;3;1;SC;Cartão de Crédito;C0753;V00254;1;Concluída;1190;1071;Giovana Leal
+Time Comercial;Dados;Power BI Essencial;2025;Qtr 4;novembro;18;1;SP;Boleto;C0321;V01120;1;Cancelada;3373;3035,84;Fábio Nery
+Time Comercial;Dados;Power BI Essencial;2025;Qtr 4;novembro;23;5;SC;Boleto;C0443;V00435;1;Cancelada;1190;1130,5;Diego Fontes
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;maio;6;0;SC;Pix;C0719;V00307;1;Concluída;4868;4868,29;Aline Torres
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;maio;12;5;GO;Boleto Parcelado;C0687;V00657;12;Concluída;3953;3755,11;Elaine Prado
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;maio;23;5;MG;Boleto;C0040;V00917;1;Concluída;3107;2951,25;Giovana Leal
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;maio;23;2;MG;Cartão de Crédito;C0426;V00274;1;Concluída;3009;2407,06;Bruno Matos
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;maio;24;0;RS;Cartão de Crédito;C0012;V00726;12;Concluída;1190;1190;Heitor Campos
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 2;junho;11;0;RJ;Boleto Parcelado;C0463;V00029;6;Concluída;3307;3307,32;Elaine Prado
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 3;julho;25;1;SP;Pix;C0275;V01054;6;Concluída;5380;4842,01;Carolina Reis
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 3;setembro;5;2;SP;Cartão de Crédito;C0752;V00021;12;Cancelada;2975;2380;Heitor Campos
+Time Comercial;Dados;Power BI Essencial;2026;Qtr 3;setembro;26;0;BA;Pix;C0707;V00954;1;Concluída;3930;3929,58;Diego Fontes
+Time Comercial;Dados;Python para Dados;2025;Qtr 4;novembro;18;0;SC;Cartão de Crédito;C0589;V00074;1;Concluída;5351;5350,53;Diego Fontes
+Time Comercial;Dados;Python para Dados;2025;Qtr 4;novembro;25;0;SP;Boleto Parcelado;C0500;V00720;3;Concluída;6101;6100,66;Fábio Nery
+Time Comercial;Dados;Python para Dados;2026;Qtr 1;janeiro;20;0;GO;Boleto Parcelado;C0269;V00151;12;Concluída;1290;1290;Fábio Nery
+Time Comercial;Dados;Python para Dados;2026;Qtr 1;fevereiro;25;5;MG;Cartão de Crédito;C0125;V00647;12;Concluída;1290;1225,5;Carolina Reis
+Time Comercial;Dados;Python para Dados;2026;Qtr 1;março;17;1;PR;Pix;C0076;V00862;1;Concluída;1290;1161;Diego Fontes
+Time Comercial;Dados;Python para Dados;2026;Qtr 2;maio;14;15;SP;Pix;C0045;V00763;1;Concluída;4484;3811,57;Aline Torres
+Time Comercial;Dados;Python para Dados;2026;Qtr 2;junho;6;0;PR;Pix;C0307;V00591;12;Concluída;1290;1290;Carolina Reis
+Time Comercial;Dados;Python para Dados;2026;Qtr 2;junho;9;1;BA;Pix;C0453;V01020;1;Concluída;1290;1161;Carolina Reis
+Time Comercial;Dados;Python para Dados;2026;Qtr 2;junho;15;1;RS;Boleto Parcelado;C0141;V00037;3;Cancelada;1290;1161;Aline Torres
+Time Comercial;Dados;Python para Dados;2026;Qtr 2;junho;24;0;SP;Boleto Parcelado;C0751;V00691;12;Concluída;6134;6134,16;Bruno Matos
+Time Comercial;Dados;Python para Dados;2026;Qtr 3;julho;14;1;CE;Boleto Parcelado;C0262;V00453;10;Cancelada;1290;1161;Heitor Campos
+Time Comercial;Dados;Python para Dados;2026;Qtr 3;julho;22;1;MG;Cartão de Crédito;C0561;V00269;10;Concluída;1290;1161;Elaine Prado
+Time Comercial;Dados;Python para Dados;2026;Qtr 3;setembro;5;5;RJ;Cartão de Crédito;C0347;V00995;1;Reembolsada;1290;1225,5;Fábio Nery
+Time Comercial;Dados;Python para Dados;2026;Qtr 4;outubro;23;5;BA;Cartão de Crédito;C0008;V00490;1;Concluída;1290;1225,5;Aline Torres
+Time Comercial;Dados;SQL para Análise de Dados;2025;Qtr 4;outubro;15;1;RJ;Cartão de Crédito;C0124;V00761;1;Concluída;990;891;Giovana Leal
+Time Comercial;Dados;SQL para Análise de Dados;2025;Qtr 4;dezembro;2;5;SP;Boleto;C0611;V01145;1;Concluída;4950;4702,5;Carolina Reis
+Time Comercial;Dados;SQL para Análise de Dados;2025;Qtr 4;dezembro;29;5;GO;Cartão de Crédito;C0177;V00354;1;Concluída;990;940,5;Carolina Reis
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 1;janeiro;7;0;MG;Pix;C0139;V00478;3;Concluída;990;990;Fábio Nery
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 1;janeiro;16;1;SP;Boleto;C0416;V01102;2;Concluída;990;891;Fábio Nery
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 1;março;20;5;BA;Boleto Parcelado;C0725;V00080;6;Concluída;990;940,5;Diego Fontes
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 1;março;28;5;MG;Cartão de Crédito;C0401;V01037;1;Concluída;990;940,5;Bruno Matos
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;15;5;PR;Pix;C0315;V01087;12;Concluída;990;940,5;Fábio Nery
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 2;maio;27;1;RJ;Boleto Parcelado;C0210;V00705;10;Concluída;990;891;Giovana Leal
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 3;julho;24;0;SP;Cartão de Crédito;C0007;V01001;6;Concluída;2705;2705,48;Aline Torres
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;2;2;SP;Boleto;C0032;V00651;3;Concluída;990;792;Carolina Reis
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 3;setembro;18;0;SP;Pix;C0595;V00268;12;Concluída;990;990;Diego Fontes
+Time Comercial;Dados;SQL para Análise de Dados;2026;Qtr 4;outubro;6;0;PE;Boleto;C0723;V01128;3;Concluída;3111;3111,13;Aline Torres
+Time Comercial;Finanças;Finanças Pessoais;2025;Qtr 4;outubro;14;0;RJ;Pix;C0724;V00433;10;Concluída;590;590;Elaine Prado
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 1;fevereiro;12;5;SP;Pix;C0370;V00571;12;Concluída;590;560,5;Aline Torres
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 2;maio;23;0;CE;Cartão de Crédito;C0545;V00599;6;Concluída;590;590;Giovana Leal
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;6;5;RJ;Pix;C0613;V00144;6;Concluída;590;560,5;Giovana Leal
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;6;0;SP;Cartão de Crédito;C0780;V01108;10;Concluída;590;590;Diego Fontes
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 3;setembro;10;0;SC;Boleto Parcelado;C0616;V00568;10;Concluída;590;590;Elaine Prado
+Time Comercial;Finanças;Finanças Pessoais;2026;Qtr 4;outubro;30;5;BA;Boleto Parcelado;C0331;V00861;6;Concluída;590;560,5;Fábio Nery
+Time Comercial;Gestão;Gestão de Projetos;2025;Qtr 4;outubro;23;2;SP;Cartão de Crédito;C0533;V00052;10;Concluída;1090;872;Carolina Reis
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;13;5;GO;Cartão de Crédito;C0304;V00550;1;Concluída;1090;1035,5;Fábio Nery
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;14;0;GO;Cartão de Crédito;C0568;V00084;1;Concluída;1090;1090;Diego Fontes
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;18;0;SP;Boleto;C0355;V01041;1;Concluída;4030;4029,58;Heitor Campos
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 1;janeiro;24;1;BA;Boleto Parcelado;C0583;V00352;3;Concluída;1090;981;Elaine Prado
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 1;fevereiro;22;1;PE;Pix;C0607;V00105;3;Reembolsada;1090;981;Carolina Reis
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;abril;11;1;MG;Boleto;C0706;V00760;3;Concluída;1090;981;Diego Fontes
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;abril;25;5;RJ;Boleto Parcelado;C0004;V00617;10;Reembolsada;1090;1035,5;Elaine Prado
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;abril;26;0;SP;Cartão de Crédito;C0525;V00326;1;Concluída;2869;2869,33;Elaine Prado
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;maio;22;0;SP;Boleto Parcelado;C0075;V00465;12;Concluída;1090;1090;Bruno Matos
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;maio;24;5;SP;Pix;C0343;V00501;1;Concluída;1090;1035,5;Giovana Leal
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 2;junho;27;0;MG;Cartão de Crédito;C0207;V00165;1;Cancelada;4737;4736,62;Carolina Reis
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 3;julho;11;2;PE;Cartão de Crédito;C0681;V00712;1;Concluída;1090;872;Giovana Leal
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 3;agosto;18;0;SP;Cartão de Crédito;C0622;V01117;1;Concluída;1090;1090;Diego Fontes
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;13;5;RS;Boleto Parcelado;C0415;V00170;3;Concluída;1090;1035,5;Fábio Nery
+Time Comercial;Gestão;Gestão de Projetos;2026;Qtr 3;setembro;25;1;SP;Boleto Parcelado;C0119;V00837;3;Reembolsada;1090;981;Diego Fontes
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;4;2;SP;Cartão de Crédito;C0313;V00380;1;Concluída;790;632;Heitor Campos
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;outubro;8;0;SP;Boleto;C0514;V01123;2;Concluída;790;790;Elaine Prado
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;novembro;10;15;PE;Pix;C0781;V00901;1;Concluída;790;671,5;Aline Torres
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;novembro;12;1;SP;Cartão de Crédito;C0784;V00081;1;Concluída;790;711;Bruno Matos
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;7;15;BA;Cartão de Crédito;C0008;V00197;1;Concluída;790;671,5;Aline Torres
+Time Comercial;Gestão;Liderança e Equipes;2025;Qtr 4;dezembro;9;0;RJ;Cartão de Crédito;C0022;V00794;1;Concluída;790;790;Fábio Nery
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 1;fevereiro;9;15;SC;Pix;C0327;V00474;1;Reembolsada;790;671,5;Giovana Leal
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 1;fevereiro;26;5;RS;Cartão de Crédito;C0247;V00822;1;Concluída;3241;3079,38;Heitor Campos
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;abril;1;15;RJ;Pix;C0508;V00156;1;Concluída;790;671,5;Diego Fontes
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;abril;14;2;SP;Cartão de Crédito;C0788;V00927;6;Concluída;790;632;Elaine Prado
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;abril;30;0;SP;Boleto;C0346;V00824;2;Concluída;790;790;Elaine Prado
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;maio;27;15;SP;Cartão de Crédito;C0553;V00267;6;Cancelada;790;671,5;Carolina Reis
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;junho;8;1;RS;Boleto;C0371;V00443;1;Concluída;790;711;Bruno Matos
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 2;junho;16;1;PE;Cartão de Crédito;C0661;V00735;3;Concluída;790;711;Elaine Prado
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;julho;20;1;SC;Pix;C0292;V00881;12;Concluída;790;711;Giovana Leal
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;julho;22;1;RS;Pix;C0209;V00485;6;Concluída;790;711;Diego Fontes
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;julho;25;15;RJ;Cartão de Crédito;C0330;V00239;1;Concluída;2604;2213,06;Bruno Matos
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;14;0;RJ;Boleto;C0148;V00663;2;Concluída;790;790;Elaine Prado
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;agosto;20;1;PR;Boleto;C0361;V00762;2;Concluída;3950;3555;Bruno Matos
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 3;setembro;19;0;SP;Cartão de Crédito;C0202;V01125;6;Concluída;3297;3296,5;Bruno Matos
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 4;outubro;7;2;MG;Cartão de Crédito;C0329;V01151;12;Concluída;2442;1953,75;Aline Torres
+Time Comercial;Gestão;Liderança e Equipes;2026;Qtr 4;outubro;12;2;GO;Cartão de Crédito;C0364;V00140;1;Concluída;790;632;Aline Torres
+Time Comercial;Idiomas;Inglês para Negócios;2025;Qtr 4;outubro;1;5;PR;Boleto;C0732;V00556;2;Cancelada;1390;1320,5;Carolina Reis
+Time Comercial;Idiomas;Inglês para Negócios;2025;Qtr 4;outubro;11;0;RJ;Pix;C0572;V01019;10;Concluída;1390;1390;Diego Fontes
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 1;fevereiro;26;5;SC;Pix;C0151;V00182;1;Concluída;1390;1320,5;Bruno Matos
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 2;abril;22;15;SP;Boleto;C0450;V00804;2;Concluída;1390;1181,5;Elaine Prado
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 2;junho;24;5;RJ;Pix;C0259;V01011;10;Cancelada;1390;1320,5;Carolina Reis
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;2;5;PR;Cartão de Crédito;C0497;V00487;6;Cancelada;1390;1320,5;Aline Torres
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;7;1;CE;Boleto Parcelado;C0742;V00698;3;Cancelada;1390;1251;Diego Fontes
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;8;15;RJ;Cartão de Crédito;C0243;V00632;1;Concluída;1390;1181,5;Giovana Leal
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;21;1;CE;Cartão de Crédito;C0030;V00683;3;Reembolsada;1390;1251;Aline Torres
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;agosto;29;5;PE;Cartão de Crédito;C0142;V00509;1;Concluída;4197;3987,29;Aline Torres
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 3;setembro;7;1;SP;Pix;C0189;V01162;1;Concluída;1390;1251;Carolina Reis
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;12;1;PR;Pix;C0245;V00356;10;Concluída;1390;1251;Carolina Reis
+Time Comercial;Idiomas;Inglês para Negócios;2026;Qtr 4;outubro;16;5;PE;Pix;C0404;V00615;3;Concluída;3900;3704,61;Heitor Campos
+Time Comercial;Inovação;Design Thinking;2025;Qtr 4;outubro;15;5;PR;Boleto;C0458;V00627;2;Concluída;690;655,5;Heitor Campos
+Time Comercial;Inovação;Design Thinking;2025;Qtr 4;outubro;17;1;MG;Pix;C0163;V00211;1;Concluída;690;621;Fábio Nery
+Time Comercial;Inovação;Design Thinking;2025;Qtr 4;outubro;18;0;PE;Pix;C0775;V00082;1;Concluída;690;690;Bruno Matos
+Time Comercial;Inovação;Design Thinking;2025;Qtr 4;dezembro;9;15;PE;Pix;C0219;V00850;1;Reembolsada;690;586,5;Heitor Campos
+Time Comercial;Inovação;Design Thinking;2025;Qtr 4;dezembro;17;1;RJ;Cartão de Crédito;C0264;V00424;3;Concluída;690;621;Elaine Prado
+Time Comercial;Inovação;Design Thinking;2026;Qtr 2;maio;19;0;MG;Cartão de Crédito;C0091;V00012;6;Concluída;690;690;Carolina Reis
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;julho;1;5;BA;Boleto;C0232;V00242;2;Cancelada;690;655,5;Fábio Nery
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;julho;3;0;MG;Boleto;C0296;V00913;2;Reembolsada;1725;1725;Carolina Reis
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;julho;12;5;BA;Boleto Parcelado;C0740;V00536;12;Concluída;2709;2573,7;Giovana Leal
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;agosto;20;1;PE;Pix;C0240;V00371;1;Concluída;2439;2195,22;Aline Torres
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;setembro;6;2;RS;Cartão de Crédito;C0671;V00019;3;Concluída;690;552;Diego Fontes
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;setembro;16;2;SP;Cartão de Crédito;C0026;V01093;1;Concluída;690;552;Bruno Matos
+Time Comercial;Inovação;Design Thinking;2026;Qtr 3;setembro;24;5;RS;Cartão de Crédito;C0555;V00851;1;Concluída;1729;1642,71;Giovana Leal
+Time Comercial;Inovação;Design Thinking;2026;Qtr 4;outubro;4;1;RJ;Cartão de Crédito;C0538;V00262;1;Concluída;690;621;Carolina Reis
+Time Comercial;Inovação;Design Thinking;2026;Qtr 4;outubro;7;0;RS;Pix;C0384;V00798;6;Reembolsada;1725;1725;Bruno Matos
+Time Comercial;Marketing;Marketing Digital;2025;Qtr 4;dezembro;7;2;RJ;Pix;C0124;V00776;12;Concluída;950;760;Bruno Matos
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;janeiro;21;1;BA;Boleto Parcelado;C0785;V00249;10;Concluída;950;855;Diego Fontes
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;7;5;PR;Pix;C0361;V00127;1;Cancelada;950;902,5;Elaine Prado
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;14;5;PR;Boleto Parcelado;C0521;V00940;12;Cancelada;950;902,5;Giovana Leal
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;22;1;MG;Cartão de Crédito;C0551;V00181;6;Concluída;950;855;Diego Fontes
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;fevereiro;27;15;PE;Boleto;C0088;V00442;2;Concluída;950;807,5;Giovana Leal
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 1;março;16;0;SP;Boleto Parcelado;C0413;V01003;6;Cancelada;950;950;Fábio Nery
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 2;maio;21;15;RJ;Cartão de Crédito;C0211;V00036;12;Concluída;950;807,5;Giovana Leal
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 2;junho;24;0;SP;Cartão de Crédito;C0769;V01142;1;Cancelada;3843;3843,15;Aline Torres
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 3;julho;1;0;BA;Cartão de Crédito;C0086;V01095;1;Concluída;950;950;Carolina Reis
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 3;julho;17;5;BA;Pix;C0132;V01077;12;Concluída;950;902,5;Bruno Matos
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 4;outubro;17;15;PR;Cartão de Crédito;C0338;V00621;6;Concluída;950;807,5;Aline Torres
+Time Comercial;Marketing;Marketing Digital;2026;Qtr 4;outubro;25;2;PR;Pix;C0610;V00795;1;Concluída;950;760;Elaine Prado
